@@ -72,6 +72,8 @@ could behave differently; neither was tested. This is a statement about this tes
   - The ghost generator reports the nearest real site (so it repeats at one cell) and ghosts at random cells; the RPT-1 forms exploit this by design.
   - Checked and clean: the `real` flag never reaches memory or the specialists; the motor-model and attention references learn only from observed displacement and noisy percepts; the regime filter uses only the 3x3 view; no percept monitor ran without a strength separation; no attention-gate run lacked the workspace; a sleeping agent's frozen cue is negligible (wired cue correct on 999.9 of 1000 steps).
 
+- **Perception headroom (2026-11-15, `perception_headroom`).** Lowering perception accuracy from 1.00 to 0.40 costs only +46 ± 61 critical steps (929 -> 974, 20 fresh seeds): perception noise is not a lever in this agent, so the closed AST/HOT-2/PP-1/RPT-1 lines were not re-run in a noisier world. Caveat: the agent reads the true cell at action time.
+
 ## Open
 - HOT-2: why a threshold fitted to correct labels for every report does not beat always trusting (the label-source and leak questions are settled, see `radar_percept_leak.md`; threshold noise explains ~65 steps, see `radar_percept_window.md`, not the rest); learning the ghost weight; other signal strengths.
 - A neural model-free learner for AE-2, and a manipulation that isolates why the model beats the tabular learner.

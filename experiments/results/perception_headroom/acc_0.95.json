@@ -1,0 +1,2245 @@
+{
+  "git": {
+    "commit": "2e694750462848856ae86f1710d7a0d867ac5228",
+    "dirty": false
+  },
+  "params": {
+    "agent.base_agent:PERCEPTION_ACCURACY": 0.95,
+    "agent.base_agent:USE_FRONTIER_EXPLORATION": true,
+    "agent.base_agent:USE_GLOBAL_WORKSPACE": true,
+    "agent.base_agent:WORKSPACE_CAPACITY": 3,
+    "agent.base_agent:WORKSPACE_MEMORY_POLICY": "salience",
+    "agent.base_agent:WORKSPACE_MEMORY_RECALL": "nearest",
+    "agent.base_agent:WORKSPACE_MEMORY_SLOTS": 10,
+    "core.workspace.specialists:NEED_THRESHOLD": 0.3,
+    "core.workspace.workspace:DISABLED_SPECIALISTS": [
+      "habit",
+      "goal"
+    ],
+    "environment.world:FOOD_SITES": 6,
+    "environment.world:GRID_SIZE": 20,
+    "environment.world:MAX_OBSTACLES": 15,
+    "environment.world:OBSTACLE_SPAWN_CHANCE": 0.05,
+    "environment.world:SITE_REGROW_STEPS": 50,
+    "environment.world:WATER_SITES": 6
+  },
+  "runs": [
+    {
+      "agents": {
+        "SimBot-1": {
+          "action_counts": {
+            "drink_water": 513,
+            "explore": 6,
+            "rest": 24,
+            "seek_food": 457
+          },
+          "consciousness_steps": {
+            "Asleep": 28,
+            "Awake": 232,
+            "Focused": 740
+          },
+          "coverage": 0.67,
+          "distinct_cells": 268,
+          "drinks": 23,
+          "drive_by_block": [
+            0.8278714585967651,
+            0.9007841992666767
+          ],
+          "drive_last_block": 0.9007841992666767,
+          "drive_mean": 0.8643278289317209,
+          "failed_pushes": 0,
+          "fatigue_critical_steps": 71,
+          "fatigue_final": 0.8325000000000014,
+          "fatigue_mean": 0.4980100000000007,
+          "hunger_at_meal_median": 1.0,
+          "hunger_critical_steps": 353,
+          "hunger_final": 1.0,
+          "hunger_mean": 0.6600599999999998,
+          "meals": 24,
+          "moves": 895,
+          "obstacle_bumps": 0,
+          "opportunistic_actions": 5,
+          "out_of_bounds": 0,
+          "pushes": 0,
+          "reach_center_step": null,
+          "stationary_steps": 104,
+          "thirst_at_drink_median": 0.9700000000000006,
+          "thirst_critical_steps": 320,
+          "thirst_final": 0.3250000000000006,
+          "thirst_mean": 0.6188200000000004,
+          "workspace_winners": {
+            "need:fatigue": 24,
+            "need:hunger": 443,
+            "need:thirst": 499,
+            "none": 6
+          }
+        },
+        "SimBot-2": {
+          "action_counts": {
+            "drink_water": 521,
+            "explore": 5,
+            "rest": 25,
+            "seek_food": 449
+          },
+          "consciousness_steps": {
+            "Asleep": 28,
+            "Awake": 196,
+            "Focused": 776
+          },
+          "coverage": 0.8,
+          "distinct_cells": 320,
+          "drinks": 18,
+          "drive_by_block": [
+            1.06729304026806,
+            0.8732539930205487
+          ],
+          "drive_last_block": 0.8732539930205487,
+          "drive_mean": 0.9702735166443035,
+          "failed_pushes": 0,
+          "fatigue_critical_steps": 79,
+          "fatigue_final": 0.29500000000000065,
+          "fatigue_mean": 0.5203225000000012,
+          "hunger_at_meal_median": 1.0,
+          "hunger_critical_steps": 426,
+          "hunger_final": 1.0,
+          "hunger_mean": 0.7059550000000003,
+          "meals": 21,
+          "moves": 903,
+          "obstacle_bumps": 0,
+          "opportunistic_actions": 4,
+          "out_of_bounds": 0,
+          "pushes": 0,
+          "reach_center_step": 801,
+          "stationary_steps": 96,
+          "thirst_at_drink_median": 1.0,
+          "thirst_critical_steps": 445,
+          "thirst_final": 1.0,
+          "thirst_mean": 0.697355,
+          "workspace_winners": {
+            "need:fatigue": 26,
+            "need:hunger": 434,
+            "need:thirst": 507,
+            "none": 5
+          }
+        }
+      },
+      "seed": 9100
+    },
+    {
+      "agents": {
+        "SimBot-1": {
+          "action_counts": {
+            "drink_water": 758,
+            "explore": 6,
+            "rest": 23,
+            "seek_food": 213
+          },
+          "consciousness_steps": {
+            "Asleep": 30,
+            "Awake": 199,
+            "Focused": 771
+          },
+          "coverage": 0.795,
+          "distinct_cells": 318,
+          "drinks": 15,
+          "drive_by_block": [
+            0.8715307810013615,
+            1.1169911842674212
+          ],
+          "drive_last_block": 1.1169911842674212,
+          "drive_mean": 0.9942609826343912,
+          "failed_pushes": 0,
+          "fatigue_critical_steps": 78,
+          "fatigue_final": 0.5600000000000016,
+          "fatigue_mean": 0.5206000000000003,
+          "hunger_at_meal_median": 0.892500000000001,
+          "hunger_critical_steps": 421,
+          "hunger_final": 1.0,
+          "hunger_mean": 0.6976000000000004,
+          "meals": 20,
+          "moves": 906,
+          "obstacle_bumps": 0,
+          "opportunistic_actions": 5,
+          "out_of_bounds": 0,
+          "pushes": 0,
+          "reach_center_step": null,
+          "stationary_steps": 93,
+          "thirst_at_drink_median": 1.0,
+          "thirst_critical_steps": 539,
+          "thirst_final": 1.0,
+          "thirst_mean": 0.7559750000000001,
+          "workspace_winners": {
+            "need:fatigue": 24,
+            "need:hunger": 207,
+            "need:thirst": 733,
+            "none": 6
+          }
+        },
+        "SimBot-2": {
+          "action_counts": {
+            "drink_water": 260,
+            "explore": 15,
+            "rest": 30,
+            "seek_food": 695
+          },
+          "consciousness_steps": {
+            "Asleep": 25,
+            "Awake": 304,
+            "Focused": 671
+          },
+          "coverage": 0.705,
+          "distinct_cells": 282,
+          "drinks": 25,
+          "drive_by_block": [
+            0.8726239402279363,
+            0.8530416066380225
+          ],
+          "drive_last_block": 0.8530416066380225,
+          "drive_mean": 0.86283277343298,
+          "failed_pushes": 0,
+          "fatigue_critical_steps": 67,
+          "fatigue_final": 0.40250000000000047,
+          "fatigue_mean": 0.4961050000000015,
+          "hunger_at_meal_median": 1.0,
+          "hunger_critical_steps": 431,
+          "hunger_final": 0.8900000000000007,
+          "hunger_mean": 0.7037349999999998,
+          "meals": 23,
+          "moves": 882,
+          "obstacle_bumps": 0,
+          "opportunistic_actions": 4,
+          "out_of_bounds": 0,
+          "pushes": 0,
+          "reach_center_step": 257,
+          "stationary_steps": 117,
+          "thirst_at_drink_median": 0.8500000000000005,
+          "thirst_critical_steps": 289,
+          "thirst_final": 0.4000000000000002,
+          "thirst_mean": 0.5930700000000001,
+          "workspace_winners": {
+            "need:fatigue": 30,
+            "need:hunger": 681,
+            "need:thirst": 249,
+            "none": 15
+          }
+        }
+      },
+      "seed": 9101
+    },
+    {
+      "agents": {
+        "SimBot-1": {
+          "action_counts": {
+            "drink_water": 506,
+            "explore": 7,
+            "rest": 29,
+            "seek_food": 458
+          },
+          "consciousness_steps": {
+            "Asleep": 25,
+            "Awake": 311,
+            "Focused": 664
+          },
+          "coverage": 0.72,
+          "distinct_cells": 288,
+          "drinks": 23,
+          "drive_by_block": [
+            0.727913327906369,
+            0.9821673433889169
+          ],
+          "drive_last_block": 0.9821673433889169,
+          "drive_mean": 0.8550403356476429,
+          "failed_pushes": 0,
+          "fatigue_critical_steps": 67,
+          "fatigue_final": 0.6650000000000003,
+          "fatigue_mean": 0.4847875000000009,
+          "hunger_at_meal_median": 0.9150000000000006,
+          "hunger_critical_steps": 376,
+          "hunger_final": 1.0,
+          "hunger_mean": 0.6670349999999999,
+          "meals": 23,
+          "moves": 892,
+          "obstacle_bumps": 1,
+          "opportunistic_actions": 6,
+          "out_of_bounds": 0,
+          "pushes": 0,
+          "reach_center_step": 212,
+          "stationary_steps": 107,
+          "thirst_at_drink_median": 0.9150000000000006,
+          "thirst_critical_steps": 331,
+          "thirst_final": 0.135,
+          "thirst_mean": 0.6153850000000001,
+          "workspace_winners": {
+            "need:fatigue": 30,
+            "need:hunger": 447,
+            "need:thirst": 491,
+            "none": 7
+          }
+        },
+        "SimBot-2": {
+          "action_counts": {
+            "drink_water": 591,
+            "explore": 10,
+            "rest": 21,
+            "seek_food": 378
+          },
+          "consciousness_steps": {
+            "Asleep": 33,
+            "Awake": 193,
+            "Focused": 774
+          },
+          "coverage": 0.82,
+          "distinct_cells": 328,
+          "drinks": 16,
+          "drive_by_block": [
+            1.0353072320695518,
+            0.991580378662708
+          ],
+          "drive_last_block": 0.991580378662708,
+          "drive_mean": 1.0134438053661294,
+          "failed_pushes": 0,
+          "fatigue_critical_steps": 80,
+          "fatigue_final": 0.3225,
+          "fatigue_mean": 0.5260925000000013,
+          "hunger_at_meal_median": 1.0,
+          "hunger_critical_steps": 469,
+          "hunger_final": 0.5350000000000003,
+          "hunger_mean": 0.7279099999999997,
+          "meals": 20,
+          "moves": 900,
+          "obstacle_bumps": 0,
+          "opportunistic_actions": 1,
+          "out_of_bounds": 0,
+          "pushes": 0,
+          "reach_center_step": 537,
+          "stationary_steps": 99,
+          "thirst_at_drink_median": 1.0,
+          "thirst_critical_steps": 490,
+          "thirst_final": 1.0,
+          "thirst_mean": 0.7382700000000003,
+          "workspace_winners": {
+            "need:fatigue": 21,
+            "need:hunger": 366,
+            "need:thirst": 570,
+            "none": 10
+          }
+        }
+      },
+      "seed": 9102
+    },
+    {
+      "agents": {
+        "SimBot-1": {
+          "action_counts": {
+            "drink_water": 463,
+            "explore": 6,
+            "rest": 23,
+            "seek_food": 508
+          },
+          "consciousness_steps": {
+            "Asleep": 30,
+            "Awake": 275,
+            "Focused": 695
+          },
+          "coverage": 0.735,
+          "distinct_cells": 294,
+          "drinks": 20,
+          "drive_by_block": [
+            0.8921948243048979,
+            0.8927493409204782
+          ],
+          "drive_last_block": 0.8927493409204782,
+          "drive_mean": 0.8924720826126885,
+          "failed_pushes": 0,
+          "fatigue_critical_steps": 82,
+          "fatigue_final": 0.7175000000000006,
+          "fatigue_mean": 0.5005050000000011,
+          "hunger_at_meal_median": 0.7850000000000007,
+          "hunger_critical_steps": 343,
+          "hunger_final": 1.0,
+          "hunger_mean": 0.6301499999999995,
+          "meals": 24,
+          "moves": 897,
+          "obstacle_bumps": 0,
+          "opportunistic_actions": 6,
+          "out_of_bounds": 0,
+          "pushes": 0,
+          "reach_center_step": null,
+          "stationary_steps": 102,
+          "thirst_at_drink_median": 1.0,
+          "thirst_critical_steps": 396,
+          "thirst_final": 1.0,
+          "thirst_mean": 0.6729400000000004,
+          "workspace_winners": {
+            "need:fatigue": 23,
+            "need:hunger": 490,
+            "need:thirst": 451,
+            "none": 6
+          }
+        },
+        "SimBot-2": {
+          "action_counts": {
+            "drink_water": 302,
+            "explore": 5,
+            "rest": 16,
+            "seek_food": 677
+          },
+          "consciousness_steps": {
+            "Asleep": 35,
+            "Awake": 189,
+            "Focused": 776
+          },
+          "coverage": 0.7525,
+          "distinct_cells": 301,
+          "drinks": 17,
+          "drive_by_block": [
+            0.9753115104678404,
+            1.1017067815125694
+          ],
+          "drive_last_block": 1.1017067815125694,
+          "drive_mean": 1.0385091459902045,
+          "failed_pushes": 0,
+          "fatigue_critical_steps": 88,
+          "fatigue_final": 0.6025000000000047,
+          "fatigue_mean": 0.5138175000000016,
+          "hunger_at_meal_median": 0.9650000000000006,
+          "hunger_critical_steps": 540,
+          "hunger_final": 0.600000000000001,
+          "hunger_mean": 0.754765,
+          "meals": 17,
+          "moves": 910,
+          "obstacle_bumps": 0,
+          "opportunistic_actions": 8,
+          "out_of_bounds": 0,
+          "pushes": 0,
+          "reach_center_step": null,
+          "stationary_steps": 89,
+          "thirst_at_drink_median": 0.9500000000000006,
+          "thirst_critical_steps": 503,
+          "thirst_final": 0.5100000000000002,
+          "thirst_mean": 0.7177600000000004,
+          "workspace_winners": {
+            "need:fatigue": 16,
+            "need:hunger": 653,
+            "need:thirst": 291,
+            "none": 5
+          }
+        }
+      },
+      "seed": 9103
+    },
+    {
+      "agents": {
+        "SimBot-1": {
+          "action_counts": {
+            "drink_water": 214,
+            "explore": 6,
+            "rest": 15,
+            "seek_food": 765
+          },
+          "consciousness_steps": {
+            "Asleep": 36,
+            "Awake": 133,
+            "Focused": 831
+          },
+          "coverage": 0.7875,
+          "distinct_cells": 315,
+          "drinks": 18,
+          "drive_by_block": [
+            1.0141036504264795,
+            1.08170796090669
+          ],
+          "drive_last_block": 1.08170796090669,
+          "drive_mean": 1.0479058056665855,
+          "failed_pushes": 0,
+          "fatigue_critical_steps": 84,
+          "fatigue_final": 0.605000000000003,
+          "fatigue_mean": 0.5179250000000015,
+          "hunger_at_meal_median": 1.0,
+          "hunger_critical_steps": 567,
+          "hunger_final": 1.0,
+          "hunger_mean": 0.7931249999999996,
+          "meals": 16,
+          "moves": 909,
+          "obstacle_bumps": 0,
+          "opportunistic_actions": 4,
+          "out_of_bounds": 0,
+          "pushes": 0,
+          "reach_center_step": 923,
+          "stationary_steps": 90,
+          "thirst_at_drink_median": 1.0,
+          "thirst_critical_steps": 453,
+          "thirst_final": 1.0,
+          "thirst_mean": 0.7048800000000006,
+          "workspace_winners": {
+            "need:fatigue": 15,
+            "need:hunger": 741,
+            "need:thirst": 202,
+            "none": 6
+          }
+        },
+        "SimBot-2": {
+          "action_counts": {
+            "drink_water": 264,
+            "explore": 8,
+            "rest": 21,
+            "seek_food": 707
+          },
+          "consciousness_steps": {
+            "Asleep": 31,
+            "Awake": 152,
+            "Focused": 817
+          },
+          "coverage": 0.7925,
+          "distinct_cells": 317,
+          "drinks": 23,
+          "drive_by_block": [
+            0.8332303200815494,
+            1.0811391499197778
+          ],
+          "drive_last_block": 1.0811391499197778,
+          "drive_mean": 0.9571847350006627,
+          "failed_pushes": 0,
+          "fatigue_critical_steps": 79,
+          "fatigue_final": 0.8500000000000068,
+          "fatigue_mean": 0.5173325000000025,
+          "hunger_at_meal_median": 1.0,
+          "hunger_critical_steps": 508,
+          "hunger_final": 1.0,
+          "hunger_mean": 0.7694600000000005,
+          "meals": 19,
+          "moves": 898,
+          "obstacle_bumps": 0,
+          "opportunistic_actions": 4,
+          "out_of_bounds": 0,
+          "pushes": 0,
+          "reach_center_step": 778,
+          "stationary_steps": 101,
+          "thirst_at_drink_median": 0.9650000000000007,
+          "thirst_critical_steps": 306,
+          "thirst_final": 1.0,
+          "thirst_mean": 0.6190550000000004,
+          "workspace_winners": {
+            "need:fatigue": 21,
+            "need:hunger": 686,
+            "need:thirst": 254,
+            "none": 8
+          }
+        }
+      },
+      "seed": 9104
+    },
+    {
+      "agents": {
+        "SimBot-1": {
+          "action_counts": {
+            "drink_water": 377,
+            "explore": 12,
+            "rest": 34,
+            "seek_food": 577
+          },
+          "consciousness_steps": {
+            "Asleep": 23,
+            "Awake": 426,
+            "Focused": 551
+          },
+          "coverage": 0.7675,
+          "distinct_cells": 307,
+          "drinks": 26,
+          "drive_by_block": [
+            0.8398900359718668,
+            0.6791838618407176
+          ],
+          "drive_last_block": 0.6791838618407176,
+          "drive_mean": 0.759536948906292,
+          "failed_pushes": 0,
+          "fatigue_critical_steps": 53,
+          "fatigue_final": 0.2900000000000005,
+          "fatigue_mean": 0.4693475000000005,
+          "hunger_at_meal_median": 0.955000000000001,
+          "hunger_critical_steps": 277,
+          "hunger_final": 0.6600000000000004,
+          "hunger_mean": 0.6254200000000009,
+          "meals": 26,
+          "moves": 876,
+          "obstacle_bumps": 3,
+          "opportunistic_actions": 3,
+          "out_of_bounds": 0,
+          "pushes": 0,
+          "reach_center_step": null,
+          "stationary_steps": 123,
+          "thirst_at_drink_median": 0.7675000000000005,
+          "thirst_critical_steps": 241,
+          "thirst_final": 0.775000000000001,
+          "thirst_mean": 0.5520150000000005,
+          "workspace_winners": {
+            "need:fatigue": 34,
+            "need:hunger": 562,
+            "need:thirst": 369,
+            "none": 12
+          }
+        },
+        "SimBot-2": {
+          "action_counts": {
+            "drink_water": 522,
+            "explore": 8,
+            "rest": 26,
+            "seek_food": 444
+          },
+          "consciousness_steps": {
+            "Asleep": 28,
+            "Awake": 292,
+            "Focused": 680
+          },
+          "coverage": 0.765,
+          "distinct_cells": 306,
+          "drinks": 20,
+          "drive_by_block": [
+            0.8437564492696056,
+            0.9668772805147176
+          ],
+          "drive_last_block": 0.9668772805147176,
+          "drive_mean": 0.9053168648921616,
+          "failed_pushes": 0,
+          "fatigue_critical_steps": 77,
+          "fatigue_final": 0.3225,
+          "fatigue_mean": 0.5001625000000013,
+          "hunger_at_meal_median": 0.8650000000000005,
+          "hunger_critical_steps": 365,
+          "hunger_final": 0.39500000000000146,
+          "hunger_mean": 0.6645850000000005,
+          "meals": 23,
+          "moves": 892,
+          "obstacle_bumps": 3,
+          "opportunistic_actions": 4,
+          "out_of_bounds": 0,
+          "pushes": 0,
+          "reach_center_step": 393,
+          "stationary_steps": 107,
+          "thirst_at_drink_median": 0.9575000000000002,
+          "thirst_critical_steps": 427,
+          "thirst_final": 0.7100000000000004,
+          "thirst_mean": 0.6722750000000001,
+          "workspace_winners": {
+            "need:fatigue": 27,
+            "need:hunger": 431,
+            "need:thirst": 506,
+            "none": 8
+          }
+        }
+      },
+      "seed": 9105
+    },
+    {
+      "agents": {
+        "SimBot-1": {
+          "action_counts": {
+            "drink_water": 757,
+            "explore": 23,
+            "rest": 27,
+            "seek_food": 193
+          },
+          "consciousness_steps": {
+            "Asleep": 29,
+            "Awake": 337,
+            "Focused": 634
+          },
+          "coverage": 0.6675,
+          "distinct_cells": 267,
+          "drinks": 21,
+          "drive_by_block": [
+            0.8952816764941872,
+            0.9492478217684276
+          ],
+          "drive_last_block": 0.9492478217684276,
+          "drive_mean": 0.922264749131307,
+          "failed_pushes": 0,
+          "fatigue_critical_steps": 72,
+          "fatigue_final": 0.6800000000000005,
+          "fatigue_mean": 0.49217750000000143,
+          "hunger_at_meal_median": 0.6950000000000005,
+          "hunger_critical_steps": 383,
+          "hunger_final": 0.8350000000000005,
+          "hunger_mean": 0.63847,
+          "meals": 26,
+          "moves": 874,
+          "obstacle_bumps": 0,
+          "opportunistic_actions": 10,
+          "out_of_bounds": 0,
+          "pushes": 0,
+          "reach_center_step": 694,
+          "stationary_steps": 125,
+          "thirst_at_drink_median": 0.9400000000000006,
+          "thirst_critical_steps": 506,
+          "thirst_final": 0.20999999999999996,
+          "thirst_mean": 0.7126050000000003,
+          "workspace_winners": {
+            "need:fatigue": 27,
+            "need:hunger": 187,
+            "need:thirst": 734,
+            "none": 23
+          }
+        },
+        "SimBot-2": {
+          "action_counts": {
+            "drink_water": 289,
+            "explore": 13,
+            "rest": 20,
+            "seek_food": 678
+          },
+          "consciousness_steps": {
+            "Asleep": 34,
+            "Awake": 253,
+            "Focused": 713
+          },
+          "coverage": 0.795,
+          "distinct_cells": 318,
+          "drinks": 20,
+          "drive_by_block": [
+            0.950205642523509,
+            1.0434456069780067
+          ],
+          "drive_last_block": 1.0434456069780067,
+          "drive_mean": 0.9968256247507582,
+          "failed_pushes": 0,
+          "fatigue_critical_steps": 78,
+          "fatigue_final": 0.6475000000000021,
+          "fatigue_mean": 0.5055675000000008,
+          "hunger_at_meal_median": 1.0,
+          "hunger_critical_steps": 540,
+          "hunger_final": 1.0,
+          "hunger_mean": 0.7591300000000002,
+          "meals": 18,
+          "moves": 895,
+          "obstacle_bumps": 0,
+          "opportunistic_actions": 8,
+          "out_of_bounds": 0,
+          "pushes": 0,
+          "reach_center_step": 490,
+          "stationary_steps": 104,
+          "thirst_at_drink_median": 0.7900000000000005,
+          "thirst_critical_steps": 455,
+          "thirst_final": 0.7550000000000011,
+          "thirst_mean": 0.6789849999999998,
+          "workspace_winners": {
+            "need:fatigue": 20,
+            "need:hunger": 660,
+            "need:thirst": 273,
+            "none": 13
+          }
+        }
+      },
+      "seed": 9106
+    },
+    {
+      "agents": {
+        "SimBot-1": {
+          "action_counts": {
+            "drink_water": 401,
+            "explore": 5,
+            "rest": 15,
+            "seek_food": 579
+          },
+          "consciousness_steps": {
+            "Asleep": 35,
+            "Awake": 89,
+            "Focused": 876
+          },
+          "coverage": 0.6925,
+          "distinct_cells": 277,
+          "drinks": 22,
+          "drive_by_block": [
+            0.9519222633402817,
+            1.0044665598244713
+          ],
+          "drive_last_block": 1.0044665598244713,
+          "drive_mean": 0.9781944115823766,
+          "failed_pushes": 0,
+          "fatigue_critical_steps": 90,
+          "fatigue_final": 0.41000000000001163,
+          "fatigue_mean": 0.5313875000000048,
+          "hunger_at_meal_median": 1.0,
+          "hunger_critical_steps": 472,
+          "hunger_final": 0.5600000000000003,
+          "hunger_mean": 0.7413950000000001,
+          "meals": 20,
+          "moves": 903,
+          "obstacle_bumps": 0,
+          "opportunistic_actions": 8,
+          "out_of_bounds": 0,
+          "pushes": 0,
+          "reach_center_step": null,
+          "stationary_steps": 96,
+          "thirst_at_drink_median": 1.0,
+          "thirst_critical_steps": 363,
+          "thirst_final": 0.9200000000000006,
+          "thirst_mean": 0.6486650000000005,
+          "workspace_winners": {
+            "need:fatigue": 15,
+            "need:hunger": 564,
+            "need:thirst": 381,
+            "none": 5
+          }
+        },
+        "SimBot-2": {
+          "action_counts": {
+            "drink_water": 246,
+            "explore": 5,
+            "rest": 15,
+            "seek_food": 734
+          },
+          "consciousness_steps": {
+            "Asleep": 35,
+            "Awake": 118,
+            "Focused": 847
+          },
+          "coverage": 0.72,
+          "distinct_cells": 288,
+          "drinks": 19,
+          "drive_by_block": [
+            1.029201673973559,
+            1.149154760541987
+          ],
+          "drive_last_block": 1.149154760541987,
+          "drive_mean": 1.089178217257774,
+          "failed_pushes": 0,
+          "fatigue_critical_steps": 84,
+          "fatigue_final": 0.6175000000000056,
+          "fatigue_mean": 0.5425100000000025,
+          "hunger_at_meal_median": 1.0,
+          "hunger_critical_steps": 633,
+          "hunger_final": 0.6350000000000003,
+          "hunger_mean": 0.8139849999999997,
+          "meals": 14,
+          "moves": 912,
+          "obstacle_bumps": 0,
+          "opportunistic_actions": 7,
+          "out_of_bounds": 0,
+          "pushes": 0,
+          "reach_center_step": null,
+          "stationary_steps": 87,
+          "thirst_at_drink_median": 1.0,
+          "thirst_critical_steps": 451,
+          "thirst_final": 0.035,
+          "thirst_mean": 0.711515,
+          "workspace_winners": {
+            "need:fatigue": 15,
+            "need:hunger": 711,
+            "need:thirst": 234,
+            "none": 5
+          }
+        }
+      },
+      "seed": 9107
+    },
+    {
+      "agents": {
+        "SimBot-1": {
+          "action_counts": {
+            "drink_water": 386,
+            "explore": 7,
+            "rest": 19,
+            "seek_food": 588
+          },
+          "consciousness_steps": {
+            "Asleep": 33,
+            "Awake": 151,
+            "Focused": 816
+          },
+          "coverage": 0.76,
+          "distinct_cells": 304,
+          "drinks": 18,
+          "drive_by_block": [
+            1.0944090702010743,
+            0.947540079236994
+          ],
+          "drive_last_block": 0.947540079236994,
+          "drive_mean": 1.0209745747190324,
+          "failed_pushes": 0,
+          "fatigue_critical_steps": 80,
+          "fatigue_final": 0.6800000000000002,
+          "fatigue_mean": 0.5158200000000013,
+          "hunger_at_meal_median": 1.0,
+          "hunger_critical_steps": 549,
+          "hunger_final": 0.6850000000000004,
+          "hunger_mean": 0.7727249999999992,
+          "meals": 17,
+          "moves": 906,
+          "obstacle_bumps": 0,
+          "opportunistic_actions": 8,
+          "out_of_bounds": 0,
+          "pushes": 0,
+          "reach_center_step": null,
+          "stationary_steps": 93,
+          "thirst_at_drink_median": 0.9625000000000004,
+          "thirst_critical_steps": 462,
+          "thirst_final": 0.2850000000000001,
+          "thirst_mean": 0.7009399999999999,
+          "workspace_winners": {
+            "need:fatigue": 19,
+            "need:hunger": 569,
+            "need:thirst": 372,
+            "none": 7
+          }
+        },
+        "SimBot-2": {
+          "action_counts": {
+            "drink_water": 468,
+            "explore": 19,
+            "rest": 28,
+            "seek_food": 485
+          },
+          "consciousness_steps": {
+            "Asleep": 27,
+            "Awake": 315,
+            "Focused": 658
+          },
+          "coverage": 0.725,
+          "distinct_cells": 290,
+          "drinks": 21,
+          "drive_by_block": [
+            0.820869390522679,
+            1.0319305958932787
+          ],
+          "drive_last_block": 1.0319305958932787,
+          "drive_mean": 0.9263999932079774,
+          "failed_pushes": 0,
+          "fatigue_critical_steps": 70,
+          "fatigue_final": 0.6950000000000025,
+          "fatigue_mean": 0.5026675000000012,
+          "hunger_at_meal_median": 0.8000000000000005,
+          "hunger_critical_steps": 453,
+          "hunger_final": 1.0,
+          "hunger_mean": 0.6969250000000001,
+          "meals": 23,
+          "moves": 882,
+          "obstacle_bumps": 0,
+          "opportunistic_actions": 8,
+          "out_of_bounds": 0,
+          "pushes": 0,
+          "reach_center_step": null,
+          "stationary_steps": 117,
+          "thirst_at_drink_median": 0.8750000000000004,
+          "thirst_critical_steps": 409,
+          "thirst_final": 1.0,
+          "thirst_mean": 0.666235,
+          "workspace_winners": {
+            "need:fatigue": 28,
+            "need:hunger": 473,
+            "need:thirst": 453,
+            "none": 19
+          }
+        }
+      },
+      "seed": 9108
+    },
+    {
+      "agents": {
+        "SimBot-1": {
+          "action_counts": {
+            "drink_water": 186,
+            "explore": 9,
+            "rest": 27,
+            "seek_food": 778
+          },
+          "consciousness_steps": {
+            "Asleep": 26,
+            "Awake": 231,
+            "Focused": 743
+          },
+          "coverage": 0.7,
+          "distinct_cells": 280,
+          "drinks": 20,
+          "drive_by_block": [
+            0.8919496048480089,
+            1.0078947659191935
+          ],
+          "drive_last_block": 1.0078947659191935,
+          "drive_mean": 0.9499221853836002,
+          "failed_pushes": 0,
+          "fatigue_critical_steps": 63,
+          "fatigue_final": 0.8375000000000061,
+          "fatigue_mean": 0.5045400000000027,
+          "hunger_at_meal_median": 1.0,
+          "hunger_critical_steps": 463,
+          "hunger_final": 0.8500000000000005,
+          "hunger_mean": 0.7232799999999999,
+          "meals": 21,
+          "moves": 896,
+          "obstacle_bumps": 1,
+          "opportunistic_actions": 1,
+          "out_of_bounds": 0,
+          "pushes": 0,
+          "reach_center_step": 289,
+          "stationary_steps": 103,
+          "thirst_at_drink_median": 1.0,
+          "thirst_critical_steps": 423,
+          "thirst_final": 0.3550000000000001,
+          "thirst_mean": 0.6906000000000004,
+          "workspace_winners": {
+            "need:fatigue": 27,
+            "need:hunger": 755,
+            "need:thirst": 183,
+            "none": 9
+          }
+        },
+        "SimBot-2": {
+          "action_counts": {
+            "drink_water": 496,
+            "explore": 10,
+            "rest": 23,
+            "seek_food": 471
+          },
+          "consciousness_steps": {
+            "Asleep": 30,
+            "Awake": 213,
+            "Focused": 757
+          },
+          "coverage": 0.7575,
+          "distinct_cells": 303,
+          "drinks": 18,
+          "drive_by_block": [
+            0.9944720584636119,
+            1.0428579920213796
+          ],
+          "drive_last_block": 1.0428579920213796,
+          "drive_mean": 1.0186650252424971,
+          "failed_pushes": 0,
+          "fatigue_critical_steps": 75,
+          "fatigue_final": 0.26249999999999996,
+          "fatigue_mean": 0.5048650000000015,
+          "hunger_at_meal_median": 1.0,
+          "hunger_critical_steps": 576,
+          "hunger_final": 0.4950000000000002,
+          "hunger_mean": 0.7778099999999993,
+          "meals": 16,
+          "moves": 902,
+          "obstacle_bumps": 1,
+          "opportunistic_actions": 4,
+          "out_of_bounds": 0,
+          "pushes": 0,
+          "reach_center_step": 257,
+          "stationary_steps": 97,
+          "thirst_at_drink_median": 1.0,
+          "thirst_critical_steps": 473,
+          "thirst_final": 0.5350000000000003,
+          "thirst_mean": 0.7095850000000001,
+          "workspace_winners": {
+            "need:fatigue": 23,
+            "need:hunger": 458,
+            "need:thirst": 479,
+            "none": 10
+          }
+        }
+      },
+      "seed": 9109
+    },
+    {
+      "agents": {
+        "SimBot-1": {
+          "action_counts": {
+            "drink_water": 292,
+            "explore": 10,
+            "rest": 26,
+            "seek_food": 672
+          },
+          "consciousness_steps": {
+            "Asleep": 29,
+            "Awake": 201,
+            "Focused": 770
+          },
+          "coverage": 0.755,
+          "distinct_cells": 302,
+          "drinks": 22,
+          "drive_by_block": [
+            0.7471342786716432,
+            1.1206211790411171
+          ],
+          "drive_last_block": 1.1206211790411171,
+          "drive_mean": 0.9338777288563799,
+          "failed_pushes": 0,
+          "fatigue_critical_steps": 74,
+          "fatigue_final": 0.420000000000002,
+          "fatigue_mean": 0.49509250000000027,
+          "hunger_at_meal_median": 1.0,
+          "hunger_critical_steps": 455,
+          "hunger_final": 0.6000000000000003,
+          "hunger_mean": 0.7160249999999998,
+          "meals": 22,
+          "moves": 891,
+          "obstacle_bumps": 0,
+          "opportunistic_actions": 5,
+          "out_of_bounds": 0,
+          "pushes": 0,
+          "reach_center_step": null,
+          "stationary_steps": 108,
+          "thirst_at_drink_median": 1.0,
+          "thirst_critical_steps": 392,
+          "thirst_final": 0.26,
+          "thirst_mean": 0.6538100000000001,
+          "workspace_winners": {
+            "need:fatigue": 28,
+            "need:hunger": 651,
+            "need:thirst": 282,
+            "none": 10
+          }
+        },
+        "SimBot-2": {
+          "action_counts": {
+            "drink_water": 261,
+            "explore": 19,
+            "rest": 31,
+            "seek_food": 689
+          },
+          "consciousness_steps": {
+            "Asleep": 25,
+            "Awake": 339,
+            "Focused": 636
+          },
+          "coverage": 0.77,
+          "distinct_cells": 308,
+          "drinks": 24,
+          "drive_by_block": [
+            0.865010255288254,
+            0.847223162366327
+          ],
+          "drive_last_block": 0.847223162366327,
+          "drive_mean": 0.8561167088272909,
+          "failed_pushes": 0,
+          "fatigue_critical_steps": 68,
+          "fatigue_final": 0.6650000000000025,
+          "fatigue_mean": 0.48871250000000044,
+          "hunger_at_meal_median": 0.9000000000000007,
+          "hunger_critical_steps": 407,
+          "hunger_final": 0.3600000000000001,
+          "hunger_mean": 0.6645950000000005,
+          "meals": 25,
+          "moves": 875,
+          "obstacle_bumps": 1,
+          "opportunistic_actions": 10,
+          "out_of_bounds": 0,
+          "pushes": 0,
+          "reach_center_step": null,
+          "stationary_steps": 124,
+          "thirst_at_drink_median": 0.7450000000000003,
+          "thirst_critical_steps": 342,
+          "thirst_final": 1.0,
+          "thirst_mean": 0.6120650000000007,
+          "workspace_winners": {
+            "need:fatigue": 33,
+            "need:hunger": 671,
+            "need:thirst": 252,
+            "none": 19
+          }
+        }
+      },
+      "seed": 9110
+    },
+    {
+      "agents": {
+        "SimBot-1": {
+          "action_counts": {
+            "drink_water": 585,
+            "explore": 4,
+            "rest": 23,
+            "seek_food": 388
+          },
+          "consciousness_steps": {
+            "Asleep": 28,
+            "Awake": 213,
+            "Focused": 759
+          },
+          "coverage": 0.7675,
+          "distinct_cells": 307,
+          "drinks": 19,
+          "drive_by_block": [
+            0.9626077190945279,
+            0.8880338722549477
+          ],
+          "drive_last_block": 0.8880338722549477,
+          "drive_mean": 0.9253207956747375,
+          "failed_pushes": 0,
+          "fatigue_critical_steps": 67,
+          "fatigue_final": 0.8175000000000023,
+          "fatigue_mean": 0.5152550000000021,
+          "hunger_at_meal_median": 0.9850000000000003,
+          "hunger_critical_steps": 320,
+          "hunger_final": 0.7600000000000005,
+          "hunger_mean": 0.6465350000000003,
+          "meals": 26,
+          "moves": 899,
+          "obstacle_bumps": 1,
+          "opportunistic_actions": 7,
+          "out_of_bounds": 0,
+          "pushes": 0,
+          "reach_center_step": 628,
+          "stationary_steps": 100,
+          "thirst_at_drink_median": 1.0,
+          "thirst_critical_steps": 419,
+          "thirst_final": 0.3100000000000001,
+          "thirst_mean": 0.6966799999999996,
+          "workspace_winners": {
+            "need:fatigue": 23,
+            "need:hunger": 372,
+            "need:thirst": 573,
+            "none": 4
+          }
+        },
+        "SimBot-2": {
+          "action_counts": {
+            "drink_water": 282,
+            "explore": 4,
+            "rest": 13,
+            "seek_food": 701
+          },
+          "consciousness_steps": {
+            "Asleep": 38,
+            "Awake": 107,
+            "Focused": 855
+          },
+          "coverage": 0.7725,
+          "distinct_cells": 309,
+          "drinks": 18,
+          "drive_by_block": [
+            1.012505347385377,
+            1.1404845466317746
+          ],
+          "drive_last_block": 1.1404845466317746,
+          "drive_mean": 1.076494947008576,
+          "failed_pushes": 0,
+          "fatigue_critical_steps": 90,
+          "fatigue_final": 0.810000000000001,
+          "fatigue_mean": 0.5358025000000025,
+          "hunger_at_meal_median": 1.0,
+          "hunger_critical_steps": 607,
+          "hunger_final": 1.0,
+          "hunger_mean": 0.8053250000000004,
+          "meals": 14,
+          "moves": 913,
+          "obstacle_bumps": 0,
+          "opportunistic_actions": 6,
+          "out_of_bounds": 0,
+          "pushes": 0,
+          "reach_center_step": 357,
+          "stationary_steps": 86,
+          "thirst_at_drink_median": 1.0,
+          "thirst_critical_steps": 430,
+          "thirst_final": 1.0,
+          "thirst_mean": 0.6997900000000004,
+          "workspace_winners": {
+            "need:fatigue": 13,
+            "need:hunger": 677,
+            "need:thirst": 268,
+            "none": 4
+          }
+        }
+      },
+      "seed": 9111
+    },
+    {
+      "agents": {
+        "SimBot-1": {
+          "action_counts": {
+            "drink_water": 590,
+            "explore": 8,
+            "rest": 22,
+            "seek_food": 380
+          },
+          "consciousness_steps": {
+            "Asleep": 30,
+            "Awake": 146,
+            "Focused": 824
+          },
+          "coverage": 0.7775,
+          "distinct_cells": 311,
+          "drinks": 17,
+          "drive_by_block": [
+            0.9802317891238153,
+            1.051045002254173
+          ],
+          "drive_last_block": 1.051045002254173,
+          "drive_mean": 1.015638395688995,
+          "failed_pushes": 0,
+          "fatigue_critical_steps": 77,
+          "fatigue_final": 0.5425000000000039,
+          "fatigue_mean": 0.5158725000000012,
+          "hunger_at_meal_median": 1.0,
+          "hunger_critical_steps": 444,
+          "hunger_final": 0.7100000000000004,
+          "hunger_mean": 0.7218150000000004,
+          "meals": 21,
+          "moves": 902,
+          "obstacle_bumps": 0,
+          "opportunistic_actions": 3,
+          "out_of_bounds": 0,
+          "pushes": 0,
+          "reach_center_step": null,
+          "stationary_steps": 97,
+          "thirst_at_drink_median": 1.0,
+          "thirst_critical_steps": 506,
+          "thirst_final": 0.26,
+          "thirst_mean": 0.7451950000000005,
+          "workspace_winners": {
+            "need:fatigue": 22,
+            "need:hunger": 367,
+            "need:thirst": 573,
+            "none": 8
+          }
+        },
+        "SimBot-2": {
+          "action_counts": {
+            "drink_water": 553,
+            "explore": 20,
+            "rest": 22,
+            "seek_food": 405
+          },
+          "consciousness_steps": {
+            "Asleep": 33,
+            "Awake": 273,
+            "Focused": 694
+          },
+          "coverage": 0.825,
+          "distinct_cells": 330,
+          "drinks": 20,
+          "drive_by_block": [
+            1.0704857182005785,
+            0.8686463920192109
+          ],
+          "drive_last_block": 0.8686463920192109,
+          "drive_mean": 0.9695660551098946,
+          "failed_pushes": 0,
+          "fatigue_critical_steps": 82,
+          "fatigue_final": 0.7550000000000004,
+          "fatigue_mean": 0.4993375000000008,
+          "hunger_at_meal_median": 0.8625000000000005,
+          "hunger_critical_steps": 483,
+          "hunger_final": 0.4850000000000007,
+          "hunger_mean": 0.7118399999999997,
+          "meals": 22,
+          "moves": 883,
+          "obstacle_bumps": 0,
+          "opportunistic_actions": 6,
+          "out_of_bounds": 0,
+          "pushes": 0,
+          "reach_center_step": 687,
+          "stationary_steps": 116,
+          "thirst_at_drink_median": 0.922500000000001,
+          "thirst_critical_steps": 465,
+          "thirst_final": 0.9400000000000006,
+          "thirst_mean": 0.7011450000000007,
+          "workspace_winners": {
+            "need:fatigue": 23,
+            "need:hunger": 396,
+            "need:thirst": 528,
+            "none": 20
+          }
+        }
+      },
+      "seed": 9112
+    },
+    {
+      "agents": {
+        "SimBot-1": {
+          "action_counts": {
+            "drink_water": 415,
+            "explore": 7,
+            "rest": 24,
+            "seek_food": 554
+          },
+          "consciousness_steps": {
+            "Asleep": 28,
+            "Awake": 286,
+            "Focused": 686
+          },
+          "coverage": 0.7375,
+          "distinct_cells": 295,
+          "drinks": 24,
+          "drive_by_block": [
+            0.8012741479258323,
+            0.8925022455800274
+          ],
+          "drive_last_block": 0.8925022455800274,
+          "drive_mean": 0.8468881967529289,
+          "failed_pushes": 0,
+          "fatigue_critical_steps": 69,
+          "fatigue_final": 0.7000000000000024,
+          "fatigue_mean": 0.5054775000000007,
+          "hunger_at_meal_median": 0.945000000000001,
+          "hunger_critical_steps": 355,
+          "hunger_final": 1.0,
+          "hunger_mean": 0.6467550000000005,
+          "meals": 24,
+          "moves": 893,
+          "obstacle_bumps": 0,
+          "opportunistic_actions": 6,
+          "out_of_bounds": 0,
+          "pushes": 0,
+          "reach_center_step": null,
+          "stationary_steps": 106,
+          "thirst_at_drink_median": 1.0,
+          "thirst_critical_steps": 297,
+          "thirst_final": 0.5850000000000003,
+          "thirst_mean": 0.6035799999999999,
+          "workspace_winners": {
+            "need:fatigue": 24,
+            "need:hunger": 538,
+            "need:thirst": 403,
+            "none": 7
+          }
+        },
+        "SimBot-2": {
+          "action_counts": {
+            "drink_water": 367,
+            "explore": 7,
+            "rest": 22,
+            "seek_food": 604
+          },
+          "consciousness_steps": {
+            "Asleep": 29,
+            "Awake": 145,
+            "Focused": 826
+          },
+          "coverage": 0.7225,
+          "distinct_cells": 289,
+          "drinks": 20,
+          "drive_by_block": [
+            0.9871097639827098,
+            0.9908227159564071
+          ],
+          "drive_last_block": 0.9908227159564071,
+          "drive_mean": 0.9889662399695586,
+          "failed_pushes": 0,
+          "fatigue_critical_steps": 77,
+          "fatigue_final": 0.9150000000000013,
+          "fatigue_mean": 0.5305075000000026,
+          "hunger_at_meal_median": 1.0,
+          "hunger_critical_steps": 483,
+          "hunger_final": 1.0,
+          "hunger_mean": 0.738465,
+          "meals": 19,
+          "moves": 903,
+          "obstacle_bumps": 0,
+          "opportunistic_actions": 4,
+          "out_of_bounds": 0,
+          "pushes": 0,
+          "reach_center_step": null,
+          "stationary_steps": 96,
+          "thirst_at_drink_median": 1.0,
+          "thirst_critical_steps": 410,
+          "thirst_final": 1.0,
+          "thirst_mean": 0.6844400000000003,
+          "workspace_winners": {
+            "need:fatigue": 22,
+            "need:hunger": 587,
+            "need:thirst": 355,
+            "none": 7
+          }
+        }
+      },
+      "seed": 9113
+    },
+    {
+      "agents": {
+        "SimBot-1": {
+          "action_counts": {
+            "drink_water": 212,
+            "explore": 13,
+            "rest": 26,
+            "seek_food": 749
+          },
+          "consciousness_steps": {
+            "Asleep": 29,
+            "Awake": 206,
+            "Focused": 765
+          },
+          "coverage": 0.77,
+          "distinct_cells": 308,
+          "drinks": 21,
+          "drive_by_block": [
+            0.8565371630979147,
+            1.0482201604470982
+          ],
+          "drive_last_block": 1.0482201604470982,
+          "drive_mean": 0.9523786617725063,
+          "failed_pushes": 0,
+          "fatigue_critical_steps": 73,
+          "fatigue_final": 0.2150000000000012,
+          "fatigue_mean": 0.4999775000000008,
+          "hunger_at_meal_median": 1.0,
+          "hunger_critical_steps": 495,
+          "hunger_final": 0.9700000000000006,
+          "hunger_mean": 0.7396849999999999,
+          "meals": 19,
+          "moves": 892,
+          "obstacle_bumps": 0,
+          "opportunistic_actions": 6,
+          "out_of_bounds": 0,
+          "pushes": 0,
+          "reach_center_step": 64,
+          "stationary_steps": 107,
+          "thirst_at_drink_median": 1.0,
+          "thirst_critical_steps": 402,
+          "thirst_final": 0.3400000000000001,
+          "thirst_mean": 0.672225,
+          "workspace_winners": {
+            "need:fatigue": 27,
+            "need:hunger": 729,
+            "need:thirst": 202,
+            "none": 13
+          }
+        },
+        "SimBot-2": {
+          "action_counts": {
+            "drink_water": 305,
+            "explore": 10,
+            "rest": 24,
+            "seek_food": 661
+          },
+          "consciousness_steps": {
+            "Asleep": 30,
+            "Awake": 180,
+            "Focused": 790
+          },
+          "coverage": 0.74,
+          "distinct_cells": 296,
+          "drinks": 21,
+          "drive_by_block": [
+            0.8621333178574179,
+            1.0338803215228352
+          ],
+          "drive_last_block": 1.0338803215228352,
+          "drive_mean": 0.9480068196901273,
+          "failed_pushes": 0,
+          "fatigue_critical_steps": 80,
+          "fatigue_final": 0.4325000000000014,
+          "fatigue_mean": 0.4877500000000008,
+          "hunger_at_meal_median": 1.0,
+          "hunger_critical_steps": 517,
+          "hunger_final": 0.5250000000000002,
+          "hunger_mean": 0.7536400000000002,
+          "meals": 20,
+          "moves": 894,
+          "obstacle_bumps": 1,
+          "opportunistic_actions": 7,
+          "out_of_bounds": 0,
+          "pushes": 0,
+          "reach_center_step": null,
+          "stationary_steps": 105,
+          "thirst_at_drink_median": 0.9950000000000008,
+          "thirst_critical_steps": 381,
+          "thirst_final": 1.0,
+          "thirst_mean": 0.6488550000000004,
+          "workspace_winners": {
+            "need:fatigue": 24,
+            "need:hunger": 644,
+            "need:thirst": 292,
+            "none": 10
+          }
+        }
+      },
+      "seed": 9114
+    },
+    {
+      "agents": {
+        "SimBot-1": {
+          "action_counts": {
+            "drink_water": 470,
+            "explore": 10,
+            "rest": 27,
+            "seek_food": 493
+          },
+          "consciousness_steps": {
+            "Asleep": 27,
+            "Awake": 254,
+            "Focused": 719
+          },
+          "coverage": 0.755,
+          "distinct_cells": 302,
+          "drinks": 19,
+          "drive_by_block": [
+            0.9571241418428637,
+            0.9661913898504891
+          ],
+          "drive_last_block": 0.9661913898504891,
+          "drive_mean": 0.9616577658466773,
+          "failed_pushes": 0,
+          "fatigue_critical_steps": 72,
+          "fatigue_final": 0.835000000000002,
+          "fatigue_mean": 0.5021400000000004,
+          "hunger_at_meal_median": 0.9350000000000006,
+          "hunger_critical_steps": 500,
+          "hunger_final": 0.9450000000000006,
+          "hunger_mean": 0.7266299999999999,
+          "meals": 19,
+          "moves": 898,
+          "obstacle_bumps": 0,
+          "opportunistic_actions": 4,
+          "out_of_bounds": 0,
+          "pushes": 0,
+          "reach_center_step": null,
+          "stationary_steps": 101,
+          "thirst_at_drink_median": 0.9250000000000006,
+          "thirst_critical_steps": 433,
+          "thirst_final": 0.7600000000000005,
+          "thirst_mean": 0.67856,
+          "workspace_winners": {
+            "need:fatigue": 27,
+            "need:hunger": 481,
+            "need:thirst": 455,
+            "none": 10
+          }
+        },
+        "SimBot-2": {
+          "action_counts": {
+            "drink_water": 572,
+            "explore": 15,
+            "rest": 23,
+            "seek_food": 390
+          },
+          "consciousness_steps": {
+            "Asleep": 30,
+            "Awake": 250,
+            "Focused": 720
+          },
+          "coverage": 0.755,
+          "distinct_cells": 302,
+          "drinks": 21,
+          "drive_by_block": [
+            0.8907640812196639,
+            0.9526163697185317
+          ],
+          "drive_last_block": 0.9526163697185317,
+          "drive_mean": 0.9216902254690986,
+          "failed_pushes": 0,
+          "fatigue_critical_steps": 78,
+          "fatigue_final": 0.65,
+          "fatigue_mean": 0.4954550000000013,
+          "hunger_at_meal_median": 0.9325000000000003,
+          "hunger_critical_steps": 417,
+          "hunger_final": 0.6750000000000004,
+          "hunger_mean": 0.6753599999999995,
+          "meals": 24,
+          "moves": 887,
+          "obstacle_bumps": 0,
+          "opportunistic_actions": 3,
+          "out_of_bounds": 0,
+          "pushes": 0,
+          "reach_center_step": 875,
+          "stationary_steps": 112,
+          "thirst_at_drink_median": 1.0,
+          "thirst_critical_steps": 419,
+          "thirst_final": 0.47000000000000025,
+          "thirst_mean": 0.6804749999999999,
+          "workspace_winners": {
+            "need:fatigue": 23,
+            "need:hunger": 377,
+            "need:thirst": 555,
+            "none": 15
+          }
+        }
+      },
+      "seed": 9115
+    },
+    {
+      "agents": {
+        "SimBot-1": {
+          "action_counts": {
+            "drink_water": 664,
+            "explore": 7,
+            "rest": 26,
+            "seek_food": 303
+          },
+          "consciousness_steps": {
+            "Asleep": 28,
+            "Awake": 253,
+            "Focused": 719
+          },
+          "coverage": 0.7475,
+          "distinct_cells": 299,
+          "drinks": 19,
+          "drive_by_block": [
+            0.8668670660683335,
+            0.9790499257519855
+          ],
+          "drive_last_block": 0.9790499257519855,
+          "drive_mean": 0.9229584959101597,
+          "failed_pushes": 0,
+          "fatigue_critical_steps": 72,
+          "fatigue_final": 0.20000000000000145,
+          "fatigue_mean": 0.4931550000000012,
+          "hunger_at_meal_median": 0.9675000000000002,
+          "hunger_critical_steps": 377,
+          "hunger_final": 0.6100000000000015,
+          "hunger_mean": 0.66853,
+          "meals": 24,
+          "moves": 896,
+          "obstacle_bumps": 0,
+          "opportunistic_actions": 3,
+          "out_of_bounds": 0,
+          "pushes": 0,
+          "reach_center_step": 94,
+          "stationary_steps": 103,
+          "thirst_at_drink_median": 1.0,
+          "thirst_critical_steps": 444,
+          "thirst_final": 0.23500000000000126,
+          "thirst_mean": 0.70089,
+          "workspace_winners": {
+            "need:fatigue": 26,
+            "need:hunger": 293,
+            "need:thirst": 646,
+            "none": 7
+          }
+        },
+        "SimBot-2": {
+          "action_counts": {
+            "drink_water": 196,
+            "explore": 10,
+            "rest": 29,
+            "seek_food": 765
+          },
+          "consciousness_steps": {
+            "Asleep": 25,
+            "Awake": 280,
+            "Focused": 695
+          },
+          "coverage": 0.765,
+          "distinct_cells": 306,
+          "drinks": 25,
+          "drive_by_block": [
+            0.8716336178747304,
+            0.9657641515018521
+          ],
+          "drive_last_block": 0.9657641515018521,
+          "drive_mean": 0.9186988846882899,
+          "failed_pushes": 0,
+          "fatigue_critical_steps": 68,
+          "fatigue_final": 0.9025000000000027,
+          "fatigue_mean": 0.5015525000000007,
+          "hunger_at_meal_median": 1.0,
+          "hunger_critical_steps": 516,
+          "hunger_final": 1.0,
+          "hunger_mean": 0.7392250000000001,
+          "meals": 19,
+          "moves": 890,
+          "obstacle_bumps": 2,
+          "opportunistic_actions": 11,
+          "out_of_bounds": 0,
+          "pushes": 0,
+          "reach_center_step": 381,
+          "stationary_steps": 109,
+          "thirst_at_drink_median": 0.7750000000000005,
+          "thirst_critical_steps": 308,
+          "thirst_final": 0.135,
+          "thirst_mean": 0.5915950000000003,
+          "workspace_winners": {
+            "need:fatigue": 30,
+            "need:hunger": 748,
+            "need:thirst": 187,
+            "none": 10
+          }
+        }
+      },
+      "seed": 9116
+    },
+    {
+      "agents": {
+        "SimBot-1": {
+          "action_counts": {
+            "drink_water": 171,
+            "explore": 11,
+            "rest": 24,
+            "seek_food": 794
+          },
+          "consciousness_steps": {
+            "Asleep": 30,
+            "Awake": 230,
+            "Focused": 740
+          },
+          "coverage": 0.765,
+          "distinct_cells": 306,
+          "drinks": 24,
+          "drive_by_block": [
+            0.8749003541060112,
+            1.037446723748863
+          ],
+          "drive_last_block": 1.037446723748863,
+          "drive_mean": 0.9561735389274374,
+          "failed_pushes": 0,
+          "fatigue_critical_steps": 78,
+          "fatigue_final": 0.25249999999999995,
+          "fatigue_mean": 0.5012075000000024,
+          "hunger_at_meal_median": 1.0,
+          "hunger_critical_steps": 562,
+          "hunger_final": 0.43500000000000016,
+          "hunger_mean": 0.76046,
+          "meals": 17,
+          "moves": 893,
+          "obstacle_bumps": 1,
+          "opportunistic_actions": 7,
+          "out_of_bounds": 0,
+          "pushes": 0,
+          "reach_center_step": null,
+          "stationary_steps": 106,
+          "thirst_at_drink_median": 0.9075000000000009,
+          "thirst_critical_steps": 352,
+          "thirst_final": 0.2750000000000001,
+          "thirst_mean": 0.6219400000000003,
+          "workspace_winners": {
+            "need:fatigue": 24,
+            "need:hunger": 775,
+            "need:thirst": 160,
+            "none": 11
+          }
+        },
+        "SimBot-2": {
+          "action_counts": {
+            "drink_water": 396,
+            "explore": 15,
+            "rest": 25,
+            "seek_food": 564
+          },
+          "consciousness_steps": {
+            "Asleep": 30,
+            "Awake": 313,
+            "Focused": 657
+          },
+          "coverage": 0.795,
+          "distinct_cells": 318,
+          "drinks": 22,
+          "drive_by_block": [
+            0.9895661746137089,
+            0.766196684278486
+          ],
+          "drive_last_block": 0.766196684278486,
+          "drive_mean": 0.8778814294460973,
+          "failed_pushes": 0,
+          "fatigue_critical_steps": 74,
+          "fatigue_final": 0.4725000000000012,
+          "fatigue_mean": 0.4908100000000007,
+          "hunger_at_meal_median": 0.7825000000000004,
+          "hunger_critical_steps": 388,
+          "hunger_final": 0.3850000000000001,
+          "hunger_mean": 0.6517249999999997,
+          "meals": 24,
+          "moves": 883,
+          "obstacle_bumps": 1,
+          "opportunistic_actions": 6,
+          "out_of_bounds": 0,
+          "pushes": 0,
+          "reach_center_step": null,
+          "stationary_steps": 116,
+          "thirst_at_drink_median": 1.0,
+          "thirst_critical_steps": 371,
+          "thirst_final": 0.3350000000000001,
+          "thirst_mean": 0.6591849999999994,
+          "workspace_winners": {
+            "need:fatigue": 25,
+            "need:hunger": 546,
+            "need:thirst": 384,
+            "none": 15
+          }
+        }
+      },
+      "seed": 9117
+    },
+    {
+      "agents": {
+        "SimBot-1": {
+          "action_counts": {
+            "drink_water": 374,
+            "explore": 7,
+            "rest": 15,
+            "seek_food": 604
+          },
+          "consciousness_steps": {
+            "Asleep": 36,
+            "Awake": 211,
+            "Focused": 753
+          },
+          "coverage": 0.765,
+          "distinct_cells": 306,
+          "drinks": 19,
+          "drive_by_block": [
+            0.9785773533749161,
+            1.042035435785569
+          ],
+          "drive_last_block": 1.042035435785569,
+          "drive_mean": 1.010306394580243,
+          "failed_pushes": 0,
+          "fatigue_critical_steps": 84,
+          "fatigue_final": 0.7775000000000025,
+          "fatigue_mean": 0.5228875000000015,
+          "hunger_at_meal_median": 1.0,
+          "hunger_critical_steps": 550,
+          "hunger_final": 1.0,
+          "hunger_mean": 0.7671599999999997,
+          "meals": 17,
+          "moves": 906,
+          "obstacle_bumps": 0,
+          "opportunistic_actions": 6,
+          "out_of_bounds": 0,
+          "pushes": 0,
+          "reach_center_step": null,
+          "stationary_steps": 93,
+          "thirst_at_drink_median": 1.0,
+          "thirst_critical_steps": 406,
+          "thirst_final": 1.0,
+          "thirst_mean": 0.6658000000000002,
+          "workspace_winners": {
+            "need:fatigue": 15,
+            "need:hunger": 586,
+            "need:thirst": 356,
+            "none": 7
+          }
+        },
+        "SimBot-2": {
+          "action_counts": {
+            "drink_water": 484,
+            "explore": 8,
+            "rest": 13,
+            "seek_food": 495
+          },
+          "consciousness_steps": {
+            "Asleep": 38,
+            "Awake": 133,
+            "Focused": 829
+          },
+          "coverage": 0.66,
+          "distinct_cells": 264,
+          "drinks": 19,
+          "drive_by_block": [
+            0.9391822993491142,
+            1.1315107424772244
+          ],
+          "drive_last_block": 1.1315107424772244,
+          "drive_mean": 1.035346520913168,
+          "failed_pushes": 0,
+          "fatigue_critical_steps": 95,
+          "fatigue_final": 0.7725000000000032,
+          "fatigue_mean": 0.5422800000000018,
+          "hunger_at_meal_median": 1.0,
+          "hunger_critical_steps": 512,
+          "hunger_final": 1.0,
+          "hunger_mean": 0.7520800000000001,
+          "meals": 20,
+          "moves": 902,
+          "obstacle_bumps": 0,
+          "opportunistic_actions": 4,
+          "out_of_bounds": 0,
+          "pushes": 0,
+          "reach_center_step": null,
+          "stationary_steps": 97,
+          "thirst_at_drink_median": 1.0,
+          "thirst_critical_steps": 422,
+          "thirst_final": 1.0,
+          "thirst_mean": 0.7054450000000002,
+          "workspace_winners": {
+            "need:fatigue": 13,
+            "need:hunger": 474,
+            "need:thirst": 467,
+            "none": 8
+          }
+        }
+      },
+      "seed": 9118
+    },
+    {
+      "agents": {
+        "SimBot-1": {
+          "action_counts": {
+            "drink_water": 400,
+            "explore": 10,
+            "rest": 26,
+            "seek_food": 564
+          },
+          "consciousness_steps": {
+            "Asleep": 28,
+            "Awake": 244,
+            "Focused": 728
+          },
+          "coverage": 0.775,
+          "distinct_cells": 310,
+          "drinks": 19,
+          "drive_by_block": [
+            1.0385012283347905,
+            0.7922938967397938
+          ],
+          "drive_last_block": 0.7922938967397938,
+          "drive_mean": 0.9153975625372924,
+          "failed_pushes": 0,
+          "fatigue_critical_steps": 72,
+          "fatigue_final": 0.4475000000000023,
+          "fatigue_mean": 0.49948000000000065,
+          "hunger_at_meal_median": 0.8200000000000011,
+          "hunger_critical_steps": 394,
+          "hunger_final": 0.695000000000001,
+          "hunger_mean": 0.656005,
+          "meals": 24,
+          "moves": 893,
+          "obstacle_bumps": 0,
+          "opportunistic_actions": 9,
+          "out_of_bounds": 0,
+          "pushes": 0,
+          "reach_center_step": null,
+          "stationary_steps": 106,
+          "thirst_at_drink_median": 1.0,
+          "thirst_critical_steps": 439,
+          "thirst_final": 1.0,
+          "thirst_mean": 0.6961100000000003,
+          "workspace_winners": {
+            "need:fatigue": 26,
+            "need:hunger": 548,
+            "need:thirst": 388,
+            "none": 10
+          }
+        },
+        "SimBot-2": {
+          "action_counts": {
+            "drink_water": 269,
+            "explore": 8,
+            "rest": 15,
+            "seek_food": 708
+          },
+          "consciousness_steps": {
+            "Asleep": 36,
+            "Awake": 120,
+            "Focused": 844
+          },
+          "coverage": 0.745,
+          "distinct_cells": 298,
+          "drinks": 19,
+          "drive_by_block": [
+            0.9673714013960847,
+            1.1267268250927776
+          ],
+          "drive_last_block": 1.1267268250927776,
+          "drive_mean": 1.0470491132444313,
+          "failed_pushes": 0,
+          "fatigue_critical_steps": 91,
+          "fatigue_final": 0.41000000000000136,
+          "fatigue_mean": 0.5136725000000014,
+          "hunger_at_meal_median": 1.0,
+          "hunger_critical_steps": 635,
+          "hunger_final": 1.0,
+          "hunger_mean": 0.8173050000000004,
+          "meals": 14,
+          "moves": 908,
+          "obstacle_bumps": 0,
+          "opportunistic_actions": 5,
+          "out_of_bounds": 0,
+          "pushes": 0,
+          "reach_center_step": 729,
+          "stationary_steps": 91,
+          "thirst_at_drink_median": 1.0,
+          "thirst_critical_steps": 422,
+          "thirst_final": 1.0,
+          "thirst_mean": 0.6872000000000004,
+          "workspace_winners": {
+            "need:fatigue": 15,
+            "need:hunger": 686,
+            "need:thirst": 255,
+            "none": 8
+          }
+        }
+      },
+      "seed": 9119
+    }
+  ],
+  "scenario": "sites",
+  "schema": 1,
+  "seeds": [
+    9100,
+    9101,
+    9102,
+    9103,
+    9104,
+    9105,
+    9106,
+    9107,
+    9108,
+    9109,
+    9110,
+    9111,
+    9112,
+    9113,
+    9114,
+    9115,
+    9116,
+    9117,
+    9118,
+    9119
+  ],
+  "steps": 1000,
+  "summary": {
+    "action_counts": {
+      "drink_water": 409.45,
+      "explore": 9.7,
+      "rest": 22.925,
+      "seek_food": 557.925
+    },
+    "agent_runs": 40,
+    "consciousness_steps": {
+      "Asleep": 30.2,
+      "Awake": 224.825,
+      "Focused": 744.975
+    },
+    "coverage": {
+      "max": 0.825,
+      "mean": 0.7523125,
+      "min": 0.66,
+      "std": 0.03852510342296306
+    },
+    "distinct_cells": {
+      "max": 330,
+      "mean": 300.925,
+      "min": 264,
+      "std": 15.410041369185224
+    },
+    "drinks": {
+      "max": 26,
+      "mean": 20.375,
+      "min": 15,
+      "std": 2.54644359843292
+    },
+    "drive_by_block": [
+      0.9237213792441871,
+      0.9834758251515618
+    ],
+    "drive_last_block": {
+      "max": 1.149154760541987,
+      "mean": 0.9834758251515618,
+      "min": 0.6791838618407176,
+      "std": 0.10801052879668874
+    },
+    "drive_mean": {
+      "max": 1.089178217257774,
+      "mean": 0.9535986021978744,
+      "min": 0.759536948906292,
+      "std": 0.06969251030561861
+    },
+    "failed_pushes": {
+      "max": 0,
+      "mean": 0,
+      "min": 0,
+      "std": 0.0
+    },
+    "fatigue_critical_steps": {
+      "max": 95,
+      "mean": 76.45,
+      "min": 53,
+      "std": 8.252120939491858
+    },
+    "fatigue_final": {
+      "max": 0.9150000000000013,
+      "mean": 0.5821875000000021,
+      "min": 0.20000000000000145,
+      "std": 0.20881824296203194
+    },
+    "fatigue_mean": {
+      "max": 0.5425100000000025,
+      "mean": 0.5075241875000014,
+      "min": 0.4693475000000005,
+      "std": 0.015914666166263428
+    },
+    "hunger_at_meal_median": {
+      "max": 1.0,
+      "mean": 0.9500625000000003,
+      "min": 0.6950000000000005,
+      "std": 0.0776942877163435
+    },
+    "hunger_critical_steps": {
+      "max": 635,
+      "mean": 464.05,
+      "min": 277,
+      "std": 86.21831301991475
+    },
+    "hunger_final": {
+      "max": 1.0,
+      "mean": 0.7823750000000003,
+      "min": 0.3600000000000001,
+      "std": 0.22139327987768717
+    },
+    "hunger_mean": {
+      "max": 0.8173050000000004,
+      "mean": 0.717067,
+      "min": 0.6254200000000009,
+      "std": 0.052804928910566616
+    },
+    "meals": {
+      "max": 26,
+      "mean": 20.625,
+      "min": 14,
+      "std": 3.3962295269901888
+    },
+    "moves": {
+      "max": 913,
+      "mean": 895.775,
+      "min": 874,
+      "std": 9.898200594047385
+    },
+    "obstacle_bumps": {
+      "max": 3,
+      "mean": 0.4,
+      "min": 0,
+      "std": 0.7681145747868608
+    },
+    "opportunistic_actions": {
+      "max": 11,
+      "mean": 5.65,
+      "min": 1,
+      "std": 2.2972810015320286
+    },
+    "out_of_bounds": {
+      "max": 0,
+      "mean": 0,
+      "min": 0,
+      "std": 0.0
+    },
+    "pushes": {
+      "max": 0,
+      "mean": 0,
+      "min": 0,
+      "std": 0.0
+    },
+    "reach_center": {
+      "completed_rate": 0.475,
+      "mean_step": 497.1578947368421
+    },
+    "stationary_steps": {
+      "max": 125,
+      "mean": 103.225,
+      "min": 86,
+      "std": 9.898200594047385
+    },
+    "thirst_at_drink_median": {
+      "max": 1.0,
+      "mean": 0.9553125000000002,
+      "min": 0.7450000000000003,
+      "std": 0.07261668949869565
+    },
+    "thirst_critical_steps": {
+      "max": 539,
+      "mean": 408.55,
+      "min": 241,
+      "std": 66.15170065841089
+    },
+    "thirst_final": {
+      "max": 1.0,
+      "mean": 0.6463750000000001,
+      "min": 0.035,
+      "std": 0.33631827838373574
+    },
+    "thirst_mean": {
+      "max": 0.7559750000000001,
+      "mean": 0.6720478750000002,
+      "min": 0.5520150000000005,
+      "std": 0.044747989743779255
+    },
+    "workspace_winners": {
+      "need:fatigue": 23.2,
+      "need:hunger": 541.6,
+      "need:thirst": 395.3,
+      "none": 9.7
+    }
+  }
+}

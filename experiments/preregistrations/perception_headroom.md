@@ -33,3 +33,17 @@ H5 (0.95 vs 1.00 differs by under 40 steps): 85%.
 ## Limits
 One agent type, one world, 20 seeds, no multiple-comparison correction. A passed gate says perception noise costs steps; it
 does not say any theory-shaped mechanism would recover them.
+
+## Result (`experiments/results/perception_headroom/`, commit 2e69475, dirty=false, seeds 9100-9119)
+| PERCEPTION_ACCURACY | critical steps (mean ± 95% CI) | difference from 1.00 |
+|---|---|---|
+| 1.00 | 929 ± 47 | - |
+| 0.95 (default) | 949 ± 37 | +20 ± 60 |
+| 0.70 | 956 ± 51 | +27 ± 69 |
+| 0.40 | 974 ± 39 | +46 ± 61 |
+- G = +46 ± 61: below 60 and the CI includes 0, so by the rule fixed above this is H3. Perception noise is not a lever in this
+  agent, even when 60% of cells are misperceived. The four closed lines stay closed.
+- H3 (45%) held; H4 held in the point estimates (929 < 949 < 956 < 974); H5 held (+20). H1 (25%) and H2 (30%) did not.
+- Reading, not tested: with the true-cell read at action time, noise only slows discovery, and walking onto a cell shows it anyway.
+  The rule says the honest next change is removing that read, a larger experiment that changes the agent's action semantics.
+  I did not do it and I am not recommending it automatically: it would change the baseline for everything.
