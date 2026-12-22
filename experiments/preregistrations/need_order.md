@@ -39,3 +39,14 @@ needs-only workspace 0.3 = 942.
 - Caveat on earlier tables: `action_counts` record the decision made in `_think_default` (`_last_performed_action`),
   before the focused-state rewrite, so they are decision labels, not executed actions. The diagnostic run used the
   final action and is unaffected. The 'seek_food 895 / drink_water 75' figures at override 0.3 therefore understate food.
+
+## Correction (2026-12-23): intervals
+The intervals listed below were computed as paired differences by seed, while `compare.py` and `FINDINGS.md` describe unpaired ones.
+The means are unchanged; the text above is left as written. Unpaired 95% intervals, recomputed from the same result files:
+
+| As written above | Difference (files) | Unpaired |
+|---|---|---|
+| +61 [+31, +89] | `need_order/neediest_0.3` - `act_threshold/needs_0.3` | +60.9 [+27.4, +94.5] |
+| -132 [-158, -107] | `need_order/neediest_0.3` - `need_order/neediest_0.85` | -132.0 [-165.1, -99.0] |
+
+No interval changes whether it excludes zero.

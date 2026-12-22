@@ -67,3 +67,19 @@ repeat 653 (5 / 34), recurrent-pooled 997 (40 / 31).
   selected settings sit at grid edges (forgetting fast, short windows), so better settings may exist for all three forms.
 - RPT-1 is met only in the weakest algorithmic sense and the minimal implementation (a repeat counter) meets it better. Nothing
   here says anything about recurrent processing theory beyond this simulator.
+
+## Correction (2026-12-23): intervals
+The intervals listed below were computed as paired differences by seed, while `compare.py` and `FINDINGS.md` describe unpaired ones.
+The means are unchanged; the text above is left as written. Unpaired 95% intervals, recomputed from the same result files:
+
+| As written above | Difference (files) | Unpaired |
+|---|---|---|
+| -85 [-110, -60] | `recurrent_percept/recurrent` - `recurrent_percept/none` | -85.0 [-116.4, -53.6] |
+| -110 [-134, -86] | `recurrent_percept/recurrent` - `recurrent_percept/threshold` | -109.8 [-141.2, -78.3] |
+| +84 [+48, +121] | `recurrent_percept/recurrent` - `recurrent_percept/oracle` | +84.4 [+41.0, +127.9] |
+| -21 [-49, +8] | `recurrent_percept/window` - `recurrent_percept/recurrent` | -20.6 [-55.8, +14.5] |
+| -31 [-61, -2] | `recurrent_percept/repeat` - `recurrent_percept/recurrent` | -31.2 [-70.1, +7.7] (now includes zero) |
+| +228 [+207, +248] | `recurrent_percept/pooled` - `recurrent_percept/none` | +227.7 [+198.5, +257.0] |
+| +25 [0, +50] | `recurrent_percept/threshold` - `recurrent_percept/none` | +24.8 [-7.4, +57.0] |
+
+With the unpaired interval the repeat counter is no longer shown to beat the integrator; read R5 as "no worse than the integrator" (upper end +8, inside the 30-step margin).

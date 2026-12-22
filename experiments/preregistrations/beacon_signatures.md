@@ -51,3 +51,16 @@ bc_cap1_s06 1771 (35; 0.47/0.00), bc_cap1_s10 1804 (43; 0.47/0.01).
 - Reading: the cue is available exactly when needs are calm and lost when they press, as specified (by construction); the cost of
   that limit is large (up to 322 steps) when capacity is smaller than the number of concurrent contenders and zero at capacity 3.
   In this world a wire is never worse than the workspace and a workspace of capacity below 3 is clearly worse.
+
+## Correction (2026-12-23): intervals
+The intervals listed below were computed as paired differences by seed, while `compare.py` and `FINDINGS.md` describe unpaired ones.
+The means are unchanged; the text above is left as written. Unpaired 95% intervals, recomputed from the same result files:
+
+| As written above | Difference (files) | Unpaired |
+|---|---|---|
+| +322 [+306, +337] | `beacon_signatures/bc_cap1_s06` - `beacon_signatures/wired_cap1` | +321.6 [+304.3, +338.9] |
+| +33 [+20, +46] | `beacon_signatures/bc_cap1_s10` - `beacon_signatures/bc_cap1_s06` | +33.3 [+18.4, +48.1] |
+| +9 [-4, +22] | `beacon_signatures/bc_cap3` - `beacon_signatures/wired_cap3` | +8.9 [-5.4, +23.3] |
+| +34 [+21, +47] | `beacon_signatures/wired_cap1` - `beacon_signatures/wired_cap3` | +33.8 [+17.0, +50.6] |
+
+No interval changes whether it excludes zero.

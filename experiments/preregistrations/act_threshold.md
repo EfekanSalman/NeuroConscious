@@ -44,3 +44,20 @@ Total critical steps, rules with sighting memory at override 0.85/0.6/0.3: 1135/
 - Memory mismatch was worth 126 [104, 150] for the rule agent (1261 -> 1135); the earlier "252" was inflated by it.
 - Drinks stay lower for rules (14.4 at 0.3) than for needs-only (20.2, even 18.5 at 0.85); thirst-critical 541 vs 410.
 - B3 held (unchanged, needs-only does not depend on the rules' memory).
+
+## Correction (2026-12-23): intervals
+The intervals listed below were computed as paired differences by seed, while `compare.py` and `FINDINGS.md` describe unpaired ones.
+The means are unchanged; the text above is left as written. Unpaired 95% intervals, recomputed from the same result files:
+
+| As written above | Difference (files) | Unpaired |
+|---|---|---|
+| -67 [-89, -44] | `act_threshold/rules_fifo_0.3` - `act_threshold/rules_fifo_0.85` | -66.9 [-102.0, -31.9] |
+| +252 [+223, +283] | `act_threshold/rules_fifo_0.3` - `act_threshold/needs_0.3` | +252.3 [+217.9, +286.7] |
+| +469 [+449, +489] | `act_threshold/needs_0.85` - `act_threshold/needs_0.3` | +469.2 [+442.7, +495.8] |
+| -58 [-82, -35] | `act_threshold/rules_0.3` - `act_threshold/rules_0.85` | -58.1 [-90.4, -25.9] |
+| -71 [-96, -46] | `act_threshold/rules_0.6` - `act_threshold/rules_0.85` | -71.4 [-104.7, -38.1] |
+| +135 [+107, +161] | `act_threshold/rules_0.3` - `act_threshold/needs_0.3` | +134.8 [+102.1, +167.5] |
+| +193 [+165, +221] | `act_threshold/rules_0.85` - `act_threshold/needs_0.3` | +193.0 [+160.6, +225.3] |
+| 126 [104, 150] | `act_threshold/rules_fifo_0.85` - `act_threshold/rules_0.85` | +126.3 [+93.2, +159.3] |
+
+No interval changes whether it excludes zero.

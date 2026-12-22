@@ -48,3 +48,16 @@ audit_only 0.2, free 804 (36 / 23; 193), audit_only 0.02, paid 997 (39 / 56; 20)
 - Not tested further; the learned branch of HOT-2 stays closed.
 
 **Correction (later):** results here that use `RADAR_LABELS='free'` are inflated by a leak (the truth of the report being judged was used to judge it); see `radar_percept_leak.md`.
+
+## Correction (2026-12-23): intervals
+The intervals listed below were computed as paired differences by seed, while `compare.py` and `FINDINGS.md` describe unpaired ones.
+The means are unchanged; the text above is left as written. Unpaired 95% intervals, recomputed from the same result files:
+
+| As written above | Difference (files) | Unpaired |
+|---|---|---|
+| +17 [-6, +41] | `radar_percept_audit_only/audit_only_1` - `radar_percept_audit_only/audit_mixed` | +17.5 [-12.5, +47.5] |
+| +173 [+142, +203] | `radar_percept_audit_only/audit_only_1` - `radar_percept_audit_only/learned_free` | +172.8 [+135.9, +209.6] |
+| +64 [+40, +88] | `radar_percept_audit_only/audit_only_1` - `radar_percept_audit_only/none` | +63.8 [+32.3, +95.4] |
+| +271 [+245, +297] | `radar_percept_audit_only/audit_only_paid` - `radar_percept_audit_only/none` | +271.1 [+240.4, +301.8] |
+
+No interval changes whether it excludes zero.

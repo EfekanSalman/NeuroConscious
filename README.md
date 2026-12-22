@@ -19,7 +19,7 @@ Six consciousness-theory properties were tested, plus the agent's controller, me
 - Attention schema (three problems): no gain over trivial references.
 - A model of the agent's own output-input contingencies (AE-2) is needed in a weak sense, and a 4-entry table does it cheaply.
 - Higher-order monitoring (HOT-2): a designer-set threshold works; no learned monitor did, and an early "it works" result was a leak in my code, since corrected.
-- Predictive processing (PP-1) and recurrent evidence accumulation (RPT-1, weakest form): the mechanisms help, but a timer, a window or a repeat counter does as well or better.
+- Predictive processing (PP-1) and recurrent evidence accumulation (RPT-1, weakest form): the mechanisms help, but a timer, a window or a repeat counter does about as well.
 
 In this simulator the cheapest reference usually matches or beats the theory-shaped mechanism. That is a statement about this test
 bed, not about the theories.

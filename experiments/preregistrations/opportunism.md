@@ -60,3 +60,17 @@ Total critical steps (mean over agents, 100 seeds): needs-only 942 -> without op
   capacity (several admitted contents) buys, so this does not show the workspace is unnecessary in general, only that on
   this task its measured lead is carried by mechanisms a rule chain can have. Four predictions, no multiple-comparison
   correction, seeds reused, one environment, and the earlier interventions were chosen on these same seeds.
+
+## Correction (2026-12-23): intervals
+The intervals listed below were computed as paired differences by seed, while `compare.py` and `FINDINGS.md` describe unpaired ones.
+The means are unchanged; the text above is left as written. Unpaired 95% intervals, recomputed from the same result files:
+
+| As written above | Difference (files) | Unpaired |
+|---|---|---|
+| +61.2 [+38.6, +83.9] | `opportunism/needs_noopp` - `act_threshold/needs_0.3` | +61.2 [+28.4, +94.1] |
+| -55.5 [-72.6, -38.5] | `opportunism/rules_nolock_opp` - `focus_lock/rules_nolock_neediest` | -55.5 [-87.1, -24.0] |
+| -19.3 [-44.1, +5.6] | `opportunism/rules_nolock_opp` - `act_threshold/needs_0.3` | -19.3 [-51.6, +13.1] |
+| +14 [-5, +33] | `opportunism/rules_lock_opp` - `need_order/neediest_0.3` | +14.1 [-20.4, +48.7] |
+| +75 [+48, +102] | `opportunism/rules_lock_opp` - `act_threshold/needs_0.3` | +75.1 [+41.1, +109.0] |
+
+No interval changes whether it excludes zero.

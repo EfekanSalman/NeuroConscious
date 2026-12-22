@@ -34,3 +34,15 @@ admitted), window 200 722 (13; 217/1032), window 1000 **719** (12; 203/1036).
 - So noise in the threshold costs about 65 steps (window 60 is worse than no monitor), but removing it does not make the
   learned monitor useful. The learned threshold admits ~20% of reports and lets ~12 ghosts through, the hand threshold lets 7
   through; I do not know why that gap costs ~100 steps, and I stop here (eighth test on this radar).
+
+## Correction (2026-12-23): intervals
+The intervals listed below were computed as paired differences by seed, while `compare.py` and `FINDINGS.md` describe unpaired ones.
+The means are unchanged; the text above is left as written. Unpaired 95% intervals, recomputed from the same result files:
+
+| As written above | Difference (files) | Unpaired |
+|---|---|---|
+| -66 [-102, -29] | `radar_percept_window/win_1000` - `radar_percept_window/win_60` | -65.6 [-113.6, -17.6] |
+| +108 [+72, +145] | `radar_percept_window/win_1000` - `radar_percept_window/threshold` | +108.2 [+60.2, +156.2] |
+| +7 [-37, +52] | `radar_percept_window/win_1000` - `radar_percept_window/none` | +7.5 [-43.4, +58.4] |
+
+No interval changes whether it excludes zero.

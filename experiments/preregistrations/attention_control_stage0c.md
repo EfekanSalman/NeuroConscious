@@ -34,3 +34,15 @@ oracle_free 1482 (4.2; 834 / 834).
   of one cue, a cap that makes attention available only in rare calm windows) has no reachable gain for any controller. A different problem
   (attention that is graded rather than all-or-none, a signal that cannot be read from the agent's own state, a cost that is not tied to
   need pressure) might. Whether such a problem exists without being built to order is open.
+
+## Correction (2026-12-23): intervals
+The intervals listed below were computed as paired differences by seed, while `compare.py` and `FINDINGS.md` describe unpaired ones.
+The means are unchanged; the text above is left as written. Unpaired 95% intervals, recomputed from the same result files:
+
+| As written above | Difference (files) | Unpaired |
+|---|---|---|
+| +106 [+86, +127] | `ast_stage0c/oracle_c` - `ast_stage0c/wired_cap1` | +105.5 [+83.8, +127.2] |
+| +32 [+16, +48] | `ast_stage0c/oracle_free` - `ast_stage0c/wired_cap1` | +31.6 [+11.7, +51.5] |
+| +46 [+26, +66] | `ast_stage0c/none_cap1` - `ast_stage0c/oracle_c` | +45.8 [+23.6, +68.1] |
+
+No interval changes whether it excludes zero.

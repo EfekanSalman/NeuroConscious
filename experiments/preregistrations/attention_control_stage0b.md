@@ -36,3 +36,15 @@ int50_c 1624 (6.5; 860 / 540), int100_c 1613 (4.4; 832 / 528), int50_free 1459 (
 - Caveat on the decision rule: T1 holding does not show that the headroom is **reachable**. The cap creates a trap (without a cue the agent
   is critical most of the time and cannot attend; with a cue it is calm and can), and a learned controller starts inside it. Stage 1 is
   uninformative unless a good capped policy exists. Stage 0c checks that with a policy that cheats (`attention_control_stage0c`).
+
+## Correction (2026-12-23): intervals
+The intervals listed below were computed as paired differences by seed, while `compare.py` and `FINDINGS.md` describe unpaired ones.
+The means are unchanged; the text above is left as written. Unpaired 95% intervals, recomputed from the same result files:
+
+| As written above | Difference (files) | Unpaired |
+|---|---|---|
+| +164 [+143, +183] | `ast_stage0b/int100_c` - `ast_stage0b/wired_cap1` | +164.2 [+142.1, +186.3] |
+| +165 [+141, +188] | `ast_stage0b/int50_c` - `ast_stage0b/int50_free` | +164.7 [+138.8, +190.5] |
+| -19.5 [-41, +3] | `ast_stage0b/none_cap1` - `ast_stage0b/int100_c` | -19.5 [-43.1, +4.0] |
+
+No interval changes whether it excludes zero.

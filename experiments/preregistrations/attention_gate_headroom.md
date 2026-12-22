@@ -38,3 +38,18 @@ switch +100 [+56,+144] / +61 [+18,+104] (worse).
 ## Limits
 Two settings, 20 seeds, no multiple-comparison correction, one environment I designed, post-hoc changes disclosed above.
 This closes this problem, not the idea. It does not show that attention schemas cannot help.
+
+## Correction (2026-12-23): intervals
+The intervals listed below were computed as paired differences by seed, while `compare.py` and `FINDINGS.md` describe unpaired ones.
+The means are unchanged; the text above is left as written. Unpaired 95% intervals, recomputed from the same result files:
+
+| As written above | Difference (files) | Unpaired |
+|---|---|---|
+| +130 [+92,+169] | `attention_gate_headroom/a_oracle` - `attention_gate_headroom/a_none` | +130.3 [+43.1, +217.6] |
+| +167 [+121,+213] | `attention_gate_headroom/b_oracle` - `attention_gate_headroom/b_none` | +166.9 [+92.7, +241.0] |
+| -27 [-70,+16] | `attention_gate_headroom/a_oracle_free` - `attention_gate_headroom/a_none` | -27.0 [-124.5, +70.4] |
+| -94 [-145,-43] | `attention_gate_headroom/b_oracle_free` - `attention_gate_headroom/b_none` | -94.0 [-184.9, -3.2] |
+| +100 [+56,+144] | `attention_gate_headroom/a_switch` - `attention_gate_headroom/a_none` | +99.5 [+17.8, +181.2] |
+| +61 [+18,+104] | `attention_gate_headroom/b_switch` - `attention_gate_headroom/b_none` | +61.2 [-11.1, +133.4] (now includes zero) |
+
+With the unpaired interval the switch policy in setting b (+61) no longer excludes zero. The conclusion (no headroom, line closed) does not depend on it.

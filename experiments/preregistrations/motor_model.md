@@ -75,3 +75,19 @@ Slip 0 (P=150): none 1805, last 1054 (99%), vote 1229 (94%). Slip 0.3: none 1744
 - Not tested: a model-free learner (e.g. a DQN that relearns after remaps) as a competing way to cope, so "a model is
   needed" is not shown, only "a model works and a non-tracking model hurts". Seven predictions, no multiple-comparison
   correction, one environment, informed by a smoke run on other seeds as disclosed above.
+
+## Correction (2026-12-23): intervals
+The intervals listed below were computed as paired differences by seed, while `compare.py` and `FINDINGS.md` describe unpaired ones.
+The means are unchanged; the text above is left as written. Unpaired 95% intervals, recomputed from the same result files:
+
+| As written above | Difference (files) | Unpaired |
+|---|---|---|
+| -730 [-754, -707] | `motor_model/main_oracle` - `motor_model/main_none` | -730.2 [-757.0, -703.5] |
+| -659 [-687, -631] | `motor_model/main_vote` - `motor_model/main_none` | -658.8 [-688.1, -629.4] |
+| +135 [+110, +160] | `motor_model/main_wrong` - `motor_model/main_none` | +135.0 [+109.0, +161.0] |
+| +72 [+53, +90] | `motor_model/main_vote` - `motor_model/main_oracle` | +71.5 [+42.6, +100.3] |
+| -150 [-185, -115] | (`motor_model/p30_vote` - `motor_model/p30_none`) - (`motor_model/p600_vote` - `motor_model/p600_none`) | -149.9 [-187.0, -112.8] |
+| -200 [-225, -174] | `motor_model/slip30_vote` - `motor_model/slip30_last` | -199.8 [-227.4, -172.2] |
+| -175 [-213, -136] | `motor_model/slip0_last` - `motor_model/slip0_vote` | -174.8 [-218.7, -130.9] |
+
+No interval changes whether it excludes zero.

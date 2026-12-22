@@ -76,3 +76,16 @@ on 759 steps, 619 correct), last_ttl 1471 (791; 616).
 - A held-for-80-steps timer does what the belief filter does, and the learned resource rate (empty-cell prediction errors)
   made the filter worse (+48). Predictive processing in this weak sense (a belief about the regime updated by sensory
   evidence and used top-down by recall and exploration) is met, but a timer meets it equally. Still 50 steps from the sensor.
+
+## Correction (2026-12-23): intervals
+The intervals listed below were computed as paired differences by seed, while `compare.py` and `FINDINGS.md` describe unpaired ones.
+The means are unchanged; the text above is left as written. Unpaired 95% intervals, recomputed from the same result files:
+
+| As written above | Difference (files) | Unpaired |
+|---|---|---|
+| -75 [-92, -58] | `predictive_regime/filter` - `predictive_regime/none` | -74.9 [-94.9, -54.9] |
+| +48 [+33, +63] | `predictive_regime/filter` - `predictive_regime/filter_sightings` | +47.8 [+30.9, +64.7] |
+| -102 [-122, -83] | `predictive_regime_ttl/last_ttl` - `predictive_regime_ttl/none` | -102.1 [-122.3, -81.8] |
+| +12 [-2, +26] | `predictive_regime_ttl/last_ttl` - `predictive_regime_ttl/filter_sightings` | +12.1 [-6.9, +31.0] |
+
+No interval changes whether it excludes zero.

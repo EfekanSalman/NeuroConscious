@@ -45,3 +45,17 @@ ws_wrong 2006 (763 steps, all wrong), rules_none 1608, rules_wired 1480.
 - Not predicted: rules_wired is still 56-59 steps behind ws_wired / ws_broadcast [+40, +73], the same ~60 steps as in `need_order`.
 - Reading: the task makes the information necessary (A1, A3), a point-to-point wire does the job as well as the broadcast
   (A2) and the rule chain benefits equally (A5). Performance does not distinguish the workspace from direct wiring.
+
+## Correction (2026-12-23): intervals
+The intervals listed below were computed as paired differences by seed, while `compare.py` and `FINDINGS.md` describe unpaired ones.
+The means are unchanged; the text above is left as written. Unpaired 95% intervals, recomputed from the same result files:
+
+| As written above | Difference (files) | Unpaired |
+|---|---|---|
+| +162 [+144, +181] | `beacon_performance/ws_none` - `beacon_performance/ws_wired` | +161.9 [+142.6, +181.2] |
+| +3 [-10, +16] | `beacon_performance/ws_broadcast` - `beacon_performance/ws_wired` | +2.8 [-12.1, +17.7] |
+| +423 [+406, +439] | `beacon_performance/ws_wrong` - `beacon_performance/ws_none` | +422.5 [+404.8, +440.3] |
+| +159 [+138, +181] | `beacon_performance/ws_none` - `beacon_performance/ws_broadcast` | +159.1 [+139.3, +179.0] |
+| +128 [+111, +144] | `beacon_performance/rules_none` - `beacon_performance/rules_wired` | +127.5 [+108.5, +146.5] |
+
+No interval changes whether it excludes zero.

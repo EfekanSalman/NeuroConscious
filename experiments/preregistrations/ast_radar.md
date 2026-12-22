@@ -62,3 +62,16 @@ none 683 (44%, 0), oracle 971 (95%, 89), oracle_free 772 (95%, 88), chosen hand 
 - Tally of my AST attempts: three problems, three closures without a learned schema (cue broadcast with trace;
   gated attention; gated radar). In each the cheating or near-optimal reference failed to beat a trivial one by a
   reachable margin, so the comparison the theory needs (a schema against a model-free controller with the same inputs) was never run.
+
+## Correction (2026-12-23): intervals
+The intervals listed below were computed as paired differences by seed, while `compare.py` and `FINDINGS.md` describe unpaired ones.
+The means are unchanged; the text above is left as written. Unpaired 95% intervals, recomputed from the same result files:
+
+| As written above | Difference (files) | Unpaired |
+|---|---|---|
+| +89 [+19, +160] | `ast_radar/test/oracle_free` - `ast_radar/test/none` | +89.4 [+6.6, +172.3] |
+| +288 [+226, +351] | `ast_radar/test/oracle` - `ast_radar/test/none` | +288.4 [+217.1, +359.8] |
+| -268 [-324, -211] | `ast_radar/test/chosen` - `ast_radar/test/oracle` | -267.9 [-341.8, -194.0] |
+| +20 [-6, +47] | `ast_radar/test/chosen` - `ast_radar/test/none` | +20.5 [-17.1, +58.1] |
+
+No interval changes whether it excludes zero.

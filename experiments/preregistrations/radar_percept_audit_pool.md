@@ -36,3 +36,14 @@ learned-free 603 (9; 1017), audit_only pool 5 **807** (21; 778), pool 50 778 (20
   error in my audit path that tests did not catch. I did not look further; this line stops here.
 
 **Correction (later):** results here that use `RADAR_LABELS='free'` are inflated by a leak (the truth of the report being judged was used to judge it); see `radar_percept_leak.md`.
+
+## Correction (2026-12-23): intervals
+The intervals listed below were computed as paired differences by seed, while `compare.py` and `FINDINGS.md` describe unpaired ones.
+The means are unchanged; the text above is left as written. Unpaired 95% intervals, recomputed from the same result files:
+
+| As written above | Difference (files) | Unpaired |
+|---|---|---|
+| -6 [-31, +19] | `radar_percept_audit_pool/pool_500` - `radar_percept_audit_pool/pool_5` | -5.7 [-38.8, +27.5] |
+| +198 [+175, +222] | `radar_percept_audit_pool/pool_500` - `radar_percept_audit_pool/learned_free` | +198.3 [+164.4, +232.1] |
+
+No interval changes whether it excludes zero.

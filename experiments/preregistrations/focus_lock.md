@@ -61,3 +61,17 @@ corrected and the same four runs repeated. Nothing else changed.)
   feedback do nothing here. The remaining ~36 steps are not explained. Untested suspects: DQN or procedural memory when
   all needs are at or below 0.3, the Asleep/Awake split, capacity 3, how 'seek_food'/'drink_water' are executed in the
   rule agent versus the workspace. Five predictions, no multiple-comparison correction; the references were tuned on these seeds.
+
+## Correction (2026-12-23): intervals
+The intervals listed below were computed as paired differences by seed, while `compare.py` and `FINDINGS.md` describe unpaired ones.
+The means are unchanged; the text above is left as written. Unpaired 95% intervals, recomputed from the same result files:
+
+| As written above | Difference (files) | Unpaired |
+|---|---|---|
+| -24.7 [-46.2, -3.1] | `focus_lock/rules_nolock_neediest` - `need_order/neediest_0.3` | -24.7 [-57.4, +8.1] (now includes zero) |
+| +36.3 [+11.6, +60.9] | `focus_lock/rules_nolock_neediest` - `act_threshold/needs_0.3` | +36.3 [+4.2, +68.4] |
+| +311 [+289, +333] | `focus_lock/rules_nolock_fixed` - `focus_lock/rules_nolock_neediest` | +310.9 [+280.5, +341.2] |
+| -10.8 [-34.2, +12.6] | `focus_lock/needs_nopersist` - `act_threshold/needs_0.3` | -10.8 [-39.8, +18.2] |
+| -1.5 [-6.1, +3.1] | `focus_lock/needs_nofeedback` - `act_threshold/needs_0.3` | -1.5 [-34.4, +31.5] |
+
+With the unpaired interval D1 no longer excludes zero: the cost of the focus lock on its own (about 25 steps) is not established. The D1 prediction (at least 30) failed either way.

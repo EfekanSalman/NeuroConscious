@@ -23,17 +23,17 @@ section. Defaults were checked against a stored baseline and 177 unit tests afte
 |---|---|
 | Learned homeostatic control, bounded memory, exploration | Real effects that replicate (e.g. frontier exploration −147 to −187 steps; 10 memory slots equal unbounded memory when resource sites persist). |
 | Global workspace vs. a rule chain | The workspace leads by 96–134 steps, but the lead decomposes into ordinary mechanisms (a need arbiter at the right threshold, no focus lock, one-cell opportunism). The rules reach 923 vs 942 for a needs-only workspace. |
-| Broadcast vs. direct wiring when information must pass a bottleneck | No difference (+3 [−10, +16]). The information itself is necessary: a wrong cue is far worse than none. |
+| Broadcast vs. direct wiring when information must pass a bottleneck | No difference (+3 [−12, +18]). The information itself is necessary: a wrong cue is far worse than none. |
 | Attention schema (three problems) | No gain over trivial references in any; a learned schema was never built. |
 | AE-2: a model of one's own output–input contingencies | A 4-entry command table recovers about 90% of the oracle's gain and beats a tabular model-free learner by about 230 steps. Met in the weak sense, cheaply. |
 | HOT-2: monitoring how reliable one's perception is | At regime level, trusting always (742) beats the oracle monitor (849). Per percept, an oracle gains 122 and a designer-set threshold reaches it, but **no learned monitor ever worked**. |
-| PP-1: inferring the active half of the world from prediction errors | A belief filter beats having no cue by 75–123 steps and an inverted belief is 434 worse, so the content is used. But a timer that holds the last sighting for 80 steps matches it (+12 [−2, +26]). |
-| RPT-1 (weakest form): evidence accumulated across steps | The integrator beats no monitor by 85 and a single report by 110. But a raw window of the same history matches it, and a repeat counter that ignores signal strength beats it (653 vs 684). |
+| PP-1: inferring the active half of the world from prediction errors | A belief filter beats having no cue by 75–123 steps and an inverted belief is 434 worse, so the content is used. But a timer that holds the last sighting for 80 steps matches it (+12 [−7, +31]). |
+| RPT-1 (weakest form): evidence accumulated across steps | The integrator beats no monitor by 85 and a single report by 110. But a raw window of the same history matches it, and a repeat counter that ignores signal strength does no worse (653 vs 684, −31 [−70, +8]). |
 
 ## The pattern
 In most lines the cheapest reference already sat at or above the cheating oracle, or matched the theory-shaped mechanism:
 orienting attention for free was almost as good as the oracle; trusting the radar always beat trusting it selectively; a held
-timer did what a belief filter did; a repeat counter beat an integrator. Two features of this simulator seem to cause it:
+timer did what a belief filter did; a repeat counter did no worse than an integrator. Two features of this simulator seem to cause it:
 perception is a weak lever (a 3×3 view; the agent mostly finds resources by walking onto cells and from memory), and a mistaken
 percept is cheap to correct because the agent's own view removes it on sight. This is a statement about the test bed. It is not
 evidence against any theory.
@@ -45,6 +45,8 @@ evidence against any theory.
   code: the "free label" learner was shown the truth of the very report it was judging. With the leak removed it is no better
   than no monitor (823 vs 813). Results in five preregistration files and several of my explanations had to be corrected. Reading the agent's decision log
   next to the aggregate numbers would have found it in one test; it is now a step in my pre-registrations.
+- I mixed paired and unpaired intervals across files; all are now unpaired. Three results lost significance, among them "a repeat
+  counter beats the integrator".
 - Several of my predictions failed, in both directions; they are recorded as such.
 
 ## Limits

@@ -42,3 +42,15 @@ int25 1492 (37; 996 / 965), int50 1459 (19; 996 / 918), int100 1480 (10; 996 / 8
   at most about 21 steps and the stage 1 comparisons (schema vs model-free vs random-weight schema) would be decided by differences of that size.
   This environment leaves almost no room for a schema to matter; it needs a harder control problem first (for instance irregular redraw times
   or a refresh that cannot win the slot while a need is critical) or stage 1 is not informative.
+
+## Correction (2026-12-23): intervals
+The intervals listed below were computed as paired differences by seed, while `compare.py` and `FINDINGS.md` describe unpaired ones.
+The means are unchanged; the text above is left as written. Unpaired 95% intervals, recomputed from the same result files:
+
+| As written above | Difference (files) | Unpaired |
+|---|---|---|
+| +304 [+291, +317] | `ast_stage0/const_s06_notrace` - `ast_stage0/int50` | +304.2 [+290.0, +318.5] |
+| +21 [+8, +33] | `ast_stage0/int50` - `ast_stage0/wired_cap1` | +20.7 [+6.4, +34.9] |
+| -20 [-35, -4] | `ast_stage0/const_s06_notrace` - `ast_stage0/const_s06_trace` | -19.6 [-36.9, -2.4] |
+
+No interval changes whether it excludes zero.
